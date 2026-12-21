@@ -11,6 +11,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | Example | What you will see |
 | --- | --- |
 | <a href="supervised_learning/01_linear_regression_basic_example.ipynb"><img src="images/01_linear_regression.png" width="320" alt="Noisy points with the target line and the learned line almost on top of each other"></a> | **[Linear regression on synthetic data](supervised_learning/01_linear_regression_basic_example.ipynb)**<br>The data comes from a known line, so you can check how close the model gets to it. |
+| <a href="supervised_learning/01_linear_regression_ch_example.ipynb"><img src="images/01_linear_regression_california_housing.png" width="320" alt="Map of California where the most expensive districts follow the coast"></a> | **[Linear regression on California housing prices](supervised_learning/01_linear_regression_ch_example.ipynb)**<br>Real data with real problems: where the model fails, and which features matter. |
 
 ## Quick start
 
@@ -40,8 +41,8 @@ Unsupervised learning algorithms are used when the training data is not labeled,
 ### 3. Semi-Supervised Learning
 Semi-supervised learning falls between supervised learning and unsupervised learning. In semi-supervised learning, the algorithm is trained on a small amount of labeled data supplemented by a large amount of unlabeled data. Directory: `semisupervised_learning/`
 
-### 4. Reinforcement Learning
-In reinforcement learning, an agent learns to make decisions by taking actions in an environment to achieve some goals. The agent learns from the consequences of its actions, rather than from explicit teaching. Directory: `reinforcement_learning/`
+### 4. Model Evaluation and Pipelines
+Training a model is only half of the work. This category covers how to measure whether a model is good, how to compare and tune models fairly, and how to chain the preparation of the data and the model into a single pipeline. Directory: `model_evaluation/`
 
 ## How each notebook is organised
 
