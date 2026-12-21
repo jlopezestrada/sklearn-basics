@@ -6,11 +6,33 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 
 <p align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Scikit_learn_logo_small.svg/2560px-Scikit_learn_logo_small.svg.png" width="300px"></p>
 
+## Gallery
+
+| Example | What you will see |
+| --- | --- |
+| <a href="supervised_learning/01_linear_regression_basic_example.ipynb"><img src="images/01_linear_regression.png" width="320" alt="Noisy points with the target line and the learned line almost on top of each other"></a> | **[Linear regression on synthetic data](supervised_learning/01_linear_regression_basic_example.ipynb)**<br>The data comes from a known line, so you can check how close the model gets to it. |
+
+## Quick start
+
+You need Python 3.12 or newer.
+
+```bash
+git clone https://github.com/jlopezestrada/sklearn-basics.git
+cd sklearn-basics
+python -m venv .venv
+source .venv/bin/activate  # On Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+jupyter lab
+```
+
+Then open any notebook in the category folders and run it from top to bottom.
+
 ## Categories
 
 ### 1. Supervised Learning
 This category includes algorithms where the model is trained on a labeled dataset, which means that each training sample is paired with the output it should predict. Examples include regression and classification algorithms. Directory: `supervised_learning/`
-- `01_linear_regression`
+- [Linear regression on synthetic data](supervised_learning/01_linear_regression_basic_example.ipynb)
+- [Linear regression on California housing prices](supervised_learning/01_linear_regression_ch_example.ipynb) (downloads the data the first time)
 
 ### 2. Unsupervised Learning
 Unsupervised learning algorithms are used when the training data is not labeled, and the system tries to learn the patterns and the structure from the data without any explicit instructions. Directory: `unsupervised_learning/`
@@ -20,6 +42,20 @@ Semi-supervised learning falls between supervised learning and unsupervised lear
 
 ### 4. Reinforcement Learning
 In reinforcement learning, an agent learns to make decisions by taking actions in an environment to achieve some goals. The agent learns from the consequences of its actions, rather than from explicit teaching. Directory: `reinforcement_learning/`
+
+## How each notebook is organised
+
+[Linear regression on synthetic data](supervised_learning/01_linear_regression_basic_example.ipynb) is the model for new notebooks:
+
+1. The idea in a few sentences, and what you will see
+2. The data
+3. The model
+4. The result, in one main picture
+5. How good it is
+6. What happens when you change the main setting
+7. Exercises to try yourself
+
+New charts use the shared style in `style.mplstyle`. Before opening a pull request, install the development tools with `pip install -r requirements-dev.txt` and run `ruff check .` and `ruff format .`. Each pull request runs every notebook from top to bottom.
 
 # License
 ![GitHub](https://img.shields.io/github/license/jlopezestrada/sklearn-basics)
