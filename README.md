@@ -6,6 +6,8 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 
 <p align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Scikit_learn_logo_small.svg/2560px-Scikit_learn_logo_small.svg.png" width="300px"></p>
 
+**Not sure where to start?** Answer two questions in [Which model should I use?](WHICH_MODEL.md)
+
 ## Gallery
 
 | Example | What you will see |
