@@ -21,6 +21,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | <a href="supervised_learning/08_random_forests.ipynb"><img src="images/08_random_forests.png" width="320" alt="The same points with 1, 5 and 100 trees: hard thin boxes turn into a soft border"></a> | **[Random forests](supervised_learning/08_random_forests.ipynb)**<br>Many different trees vote. The border gets smoother and the model knows when it is not sure. |
 | <a href="supervised_learning/09_gradient_boosting.ipynb"><img src="images/09_gradient_boosting.png" width="320" alt="The prediction after 1, 10 and 50 rounds, with the remaining errors below, which shrink to noise"></a> | **[Gradient boosting](supervised_learning/09_gradient_boosting.ipynb)**<br>Each tree corrects the errors of the ones before. Watch the errors disappear, and learn when to stop. |
 | <a href="supervised_learning/10_naive_bayes.ipynb"><img src="images/10_naive_bayes.png" width="320" alt="A bell curve for each species over its flowers, and oval rings around each group on a map"></a> | **[Naive Bayes](supervised_learning/10_naive_bayes.ipynb)**<br>What does a typical flower of each species look like? A very fast model, and the kind of problem it cannot solve. |
+| <a href="supervised_learning/11_neural_networks.ipynb"><img src="images/11_neural_networks.png" width="320" alt="The two moons separated with 1, 4 and 50 neurons: a straight border, a zigzag and a detailed shape"></a> | **[Neural networks](supervised_learning/11_neural_networks.ipynb)**<br>Every neuron adds a fold to the border. See how a network learns, and what its neurons look at. |
 
 ## Quick start
 
@@ -52,6 +53,7 @@ This category includes algorithms where the model is trained on a labeled datase
 - [Random forests](supervised_learning/08_random_forests.ipynb)
 - [Gradient boosting](supervised_learning/09_gradient_boosting.ipynb)
 - [Naive Bayes](supervised_learning/10_naive_bayes.ipynb)
+- [Neural networks](supervised_learning/11_neural_networks.ipynb)
 
 ### 2. Unsupervised Learning
 Unsupervised learning algorithms are used when the training data is not labeled, and the system tries to learn the patterns and the structure from the data without any explicit instructions. Directory: `unsupervised_learning/`
