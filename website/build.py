@@ -24,11 +24,14 @@ CATEGORIES = {
     "supervised_learning": "Supervised",
     "unsupervised_learning": "Unsupervised",
     "semisupervised_learning": "Semi-supervised",
-    "model_evaluation": "Model evaluation",
+    "model_evaluation": "Evaluation",
+    "complete_project": "Project",
 }
+PATH = "LEARNING_PATH"
 GUIDE = "WHICH_MODEL"
 COLAB = "COLAB"
 SLIDERS = "sliders"
+QUIZ = "QUIZ"
 
 # The page with the list of solutions of each category.
 SOLUTIONS = """# Solutions
@@ -84,7 +87,11 @@ def copy_category(folder):
         SOLUTIONS + "".join(links) + "```\n", encoding="utf-8"
     )
     copy_page(REPO / folder / "README.md", target / "index.md")
-    menu = "\n".join([*names, "solutions/index"])
+    quiz = []
+    if (REPO / folder / f"{QUIZ}.md").exists():
+        copy_page(REPO / folder / f"{QUIZ}.md", target / f"{QUIZ}.md")
+        quiz = [f"Quiz <{QUIZ}>"]
+    menu = "\n".join([*names, *quiz, "solutions/index"])
     with open(target / "index.md", "a", encoding="utf-8") as index:
         index.write(f"\n```{{toctree}}\n:hidden:\n\n{menu}\n```\n")
     return [f"{folder}/{name}" for name in names]
@@ -117,7 +124,11 @@ def write_home(notebooks):
                 f"{card['caption']}\n:::\n"
             )
         home += "::::\n"
-    menu = [f"Which model? <{GUIDE}>", f"Sliders <{SLIDERS}>"]
+    menu = [
+        f"Learning path <{PATH}>",
+        f"Which model? <{GUIDE}>",
+        f"Sliders <{SLIDERS}>",
+    ]
     menu += [f"{name} <{folder}/index>" for folder, name in CATEGORIES.items()]
     home += "\n```{toctree}\n:hidden:\n\n" + "\n".join(menu) + "\n```\n"
     (SOURCE / "index.md").write_text(home, encoding="utf-8")
@@ -127,7 +138,8 @@ def main():
     shutil.rmtree(WEBSITE / "_build", ignore_errors=True)
     SOURCE.mkdir(parents=True)
     shutil.copytree(REPO / "images", SOURCE / "images")
-    copy_page(REPO / f"{GUIDE}.md", SOURCE / f"{GUIDE}.md")
+    for page in [PATH, GUIDE]:
+        copy_page(REPO / f"{page}.md", SOURCE / f"{page}.md")
     # Every example links to this page, so it does not have a place in the menu.
     colab = (REPO / f"{COLAB}.md").read_text(encoding="utf-8")
     (SOURCE / f"{COLAB}.md").write_text(

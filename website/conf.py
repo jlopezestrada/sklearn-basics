@@ -46,7 +46,8 @@ html_context = {
     "repository": "https://github.com/jlopezestrada/sklearn-basics",
     "sliders": {m["example"]: m["place"] for m in SLIDERS.finditer(sliders_page)},
 }
-html_sidebars = {"index": [], "WHICH_MODEL": [], "COLAB": [], "sliders": []}
+PAGES = ["LEARNING_PATH", "WHICH_MODEL", "COLAB", "sliders"]  # without a side menu
+html_sidebars = {page: [] for page in ["index", *PAGES]}
 html_theme_options = {
     "logo": {
         "text": "scikit-learn basics",
@@ -63,9 +64,7 @@ html_theme_options = {
     "navbar_align": "left",
     "secondary_sidebar_items": {
         "index": [],
-        "WHICH_MODEL": ["page-toc"],
-        "COLAB": ["page-toc"],
-        "sliders": ["page-toc"],
+        **{page: ["page-toc"] for page in PAGES},
         "*/*": ["page-toc", "notebook-links"],
         "*/solutions/*": ["page-toc", "notebook-links"],
     },

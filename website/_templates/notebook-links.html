@@ -1,5 +1,5 @@
 {# Links under the table of contents of each example. #}
-{%- if not pagename.endswith("/index") %}
+{%- if not pagename.endswith(("/index", "/QUIZ")) %}
 {%- if pagename in sliders %}
 <div class="tocsection">
   <a href="{{ pathto("sliders") }}#{{ sliders[pagename] }}"><i class="fa-solid fa-sliders"></i>Move the slider</a>
