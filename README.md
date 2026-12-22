@@ -38,6 +38,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | <a href="unsupervised_learning/05_pca.ipynb"><img src="images/05_pca.png" width="320" alt="Ten handwritten digits rebuilt from 2, 10 and 30 numbers, each row sharper than the one before"></a> | **[Principal component analysis](unsupervised_learning/05_pca.ipynb)**<br>Digits rebuilt from a few numbers, a map of all of them, and a trick to clean noisy images. |
 | <a href="unsupervised_learning/06_t_sne.ipynb"><img src="images/06_t_sne.png" width="320" alt="The same digits on two maps: mixed with PCA, and separated into islands with t-SNE"></a> | **[t-SNE](unsupervised_learning/06_t_sne.ipynb)**<br>Ten digits that separate into islands, and three things that these maps do not tell you. |
 | <a href="unsupervised_learning/07_anomaly_detection.ipynb"><img src="images/07_anomaly_detection.png" width="320" alt="Two maps of strangeness: one method ignores the points near a dense group, the other draws a tight ring around it"></a> | **[Anomaly detection](unsupervised_learning/07_anomaly_detection.ipynb)**<br>Find the points that look like no other, with two methods that do not always agree. |
+| <a href="unsupervised_learning/08_colour_compression.ipynb"><img src="images/08_colour_compression.png" width="320" alt="The same photo of a flower with all its colours and with 4, 16 and 64"></a> | **[Image colour compression](unsupervised_learning/08_colour_compression.ipynb)**<br>A photo painted again with only a few colours, chosen by K-means. Photo by vultilion, CC BY 2.0. |
 
 ## Quick start
 
@@ -73,7 +74,7 @@ This category includes algorithms where the model is trained on a labeled datase
 - [Which classifier should I use?](supervised_learning/12_classifier_comparison.ipynb)
 
 ### 2. Unsupervised Learning
-Unsupervised learning algorithms are used when the training data is not labeled, and the system tries to learn the patterns and the structure from the data without any explicit instructions. Directory: `unsupervised_learning/`
+Unsupervised learning algorithms are used when the training data is not labeled, and the system tries to learn the patterns and the structure from the data without any explicit instructions. Start with the [introduction to unsupervised learning](unsupervised_learning/README.md). Directory: `unsupervised_learning/`
 - [K-means](unsupervised_learning/01_k_means.ipynb)
 - [Hierarchical clustering](unsupervised_learning/02_hierarchical_clustering.ipynb)
 - [DBSCAN and HDBSCAN](unsupervised_learning/03_dbscan_hdbscan.ipynb)
@@ -81,6 +82,7 @@ Unsupervised learning algorithms are used when the training data is not labeled,
 - [Principal component analysis](unsupervised_learning/05_pca.ipynb)
 - [t-SNE](unsupervised_learning/06_t_sne.ipynb)
 - [Anomaly detection](unsupervised_learning/07_anomaly_detection.ipynb)
+- [Image colour compression](unsupervised_learning/08_colour_compression.ipynb)
 
 ### 3. Semi-Supervised Learning
 Semi-supervised learning falls between supervised learning and unsupervised learning. In semi-supervised learning, the algorithm is trained on a small amount of labeled data supplemented by a large amount of unlabeled data. Directory: `semisupervised_learning/`
