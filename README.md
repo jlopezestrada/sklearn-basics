@@ -33,6 +33,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | <a href="model_evaluation/08_explaining_a_model.ipynb"><img src="images/08_explaining_a_model.png" width="320" alt="Three charts of how the prediction rises with triglycerides, body mass index and blood pressure, one thin line per patient"></a> | **[Explaining a model](model_evaluation/08_explaining_a_model.ipynb)**<br>Which features does the model use, and how? And why the answer is about the model, not the world. |
 | <a href="unsupervised_learning/01_k_means.ipynb"><img src="images/01_k_means.png" width="320" alt="Four centres leave one corner and travel until each one is in the middle of a group"></a> | **[K-means](unsupervised_learning/01_k_means.ipynb)**<br>Watch the centres move until they find the groups, and learn how many groups to ask for. |
 | <a href="unsupervised_learning/02_hierarchical_clustering.ipynb"><img src="images/02_hierarchical_clustering.png" width="320" alt="The family tree of 150 flowers, cut into three branches, beside the three groups on a map"></a> | **[Hierarchical clustering](unsupervised_learning/02_hierarchical_clustering.ipynb)**<br>A family tree of the data. Cut it where you want to get more or fewer groups. |
+| <a href="unsupervised_learning/03_dbscan_hdbscan.ipynb"><img src="images/03_dbscan_hdbscan.png" width="320" alt="K-means cuts the two moons in half, and DBSCAN follows both shapes and leaves the noise out"></a> | **[DBSCAN and HDBSCAN](unsupervised_learning/03_dbscan_hdbscan.ipynb)**<br>Groups with any shape, found by looking for crowds. The points that fit nowhere are marked as noise. |
 
 ## Quick start
 
@@ -71,6 +72,7 @@ This category includes algorithms where the model is trained on a labeled datase
 Unsupervised learning algorithms are used when the training data is not labeled, and the system tries to learn the patterns and the structure from the data without any explicit instructions. Directory: `unsupervised_learning/`
 - [K-means](unsupervised_learning/01_k_means.ipynb)
 - [Hierarchical clustering](unsupervised_learning/02_hierarchical_clustering.ipynb)
+- [DBSCAN and HDBSCAN](unsupervised_learning/03_dbscan_hdbscan.ipynb)
 
 ### 3. Semi-Supervised Learning
 Semi-supervised learning falls between supervised learning and unsupervised learning. In semi-supervised learning, the algorithm is trained on a small amount of labeled data supplemented by a large amount of unlabeled data. Directory: `semisupervised_learning/`
