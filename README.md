@@ -6,7 +6,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 
 <p align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Scikit_learn_logo_small.svg/2560px-Scikit_learn_logo_small.svg.png" width="300px"></p>
 
-**[Read it as a website](https://jlopezestrada.github.io/sklearn-basics/)**, with a page for each example and a search box.
+**[Read it as a website](https://jlopezestrada.github.io/sklearn-basics/)**, with a page for each example, a search box and [sliders to play with the models](https://jlopezestrada.github.io/sklearn-basics/sliders.html).
 
 **Not sure where to start?** Answer two questions in [Which model should I use?](WHICH_MODEL.md)
 
@@ -48,7 +48,9 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 
 ## Quick start
 
-You need Python 3.12 or newer.
+**In the browser:** [run the notebooks in Google Colab](COLAB.md), without installing anything.
+
+**On your computer:** you need Python 3.12 or newer.
 
 ```bash
 git clone https://github.com/jlopezestrada/sklearn-basics.git
@@ -60,6 +62,8 @@ jupyter lab
 ```
 
 Then open any notebook in the category folders and run it from top to bottom.
+
+Each notebook ends with three exercises and a link to the answers.
 
 ## Categories
 
@@ -106,34 +110,9 @@ Training a model is only half of the work. This category covers how to measure w
 - [Probability calibration](model_evaluation/07_probability_calibration.ipynb)
 - [Explaining a model](model_evaluation/08_explaining_a_model.ipynb)
 
-## How each notebook is organised
+## Contributing
 
-[Linear regression on synthetic data](supervised_learning/01_linear_regression_basic_example.ipynb) is the model for new notebooks:
-
-1. The idea in a few sentences, and what you will see
-2. The data
-3. The model
-4. The result, in one main picture
-5. How good it is
-6. What happens when you change the main setting
-7. Exercises to try yourself
-
-New charts use the shared style in `style.mplstyle`. Before opening a pull request, install the development tools with `pip install -r requirements-dev.txt` and run `ruff check .` and `ruff format .`. Then run your notebook from top to bottom, for example with `jupyter nbconvert --to notebook --execute --inplace path/to/notebook.ipynb`.
-
-The workflow in `.github/workflows/notebooks.yml` checks the format and runs every notebook on Python 3.12 and 3.14. It does not start by itself. To start it, open the **Actions** tab, choose **Notebooks** and press **Run workflow**.
-
-## Website
-
-The website is at <https://jlopezestrada.github.io/sklearn-basics/>. The folder `website/` turns the notebooks, the READMEs and the gallery into a website with a search box. It shows the charts saved in the notebooks, so it does not run anything. To see it on your computer, with Python 3.13 or newer:
-
-```bash
-pip install -r website/requirements.txt
-python website/build.py
-```
-
-Then open `website/_build/html/index.html`. To add an example to the website, add it to the gallery of this README. The build stops if a notebook is missing there, or if a link between two pages is broken.
-
-To publish the changes, open the **Actions** tab, choose **Website** and press **Run workflow**. Like the other workflow, it does not start by itself.
+Did you find a mistake, or do you have an idea for an example? Read [how to contribute](CONTRIBUTING.md). It also explains how each notebook is organised and how the website works.
 
 # License
 ![GitHub](https://img.shields.io/github/license/jlopezestrada/sklearn-basics)

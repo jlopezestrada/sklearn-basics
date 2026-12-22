@@ -1,5 +1,15 @@
 """Settings of the website. Build it with: python website/build.py"""
 
+import re
+from pathlib import Path
+
+# Which example has a slider: the page of the example, and its place in the page of sliders.
+SLIDERS = re.compile(
+    r'id="(?P<place>demo-\w+)".*?\[Read the example\]\((?P<example>[\w/]+)\.ipynb\)',
+    re.DOTALL,
+)
+sliders_page = (Path(__file__).parent / "sliders.md").read_text(encoding="utf-8")
+
 project = "scikit-learn basics"
 author = "José Ángel López"
 copyright = f"2024-%Y, {author}"
@@ -32,8 +42,11 @@ html_title = "scikit-learn basics"
 html_favicon = "_static/logo.svg"
 html_baseurl = "https://jlopezestrada.github.io/sklearn-basics/"
 html_copy_source = False
-html_context = {"repository": "https://github.com/jlopezestrada/sklearn-basics"}
-html_sidebars = {"index": [], "WHICH_MODEL": []}
+html_context = {
+    "repository": "https://github.com/jlopezestrada/sklearn-basics",
+    "sliders": {m["example"]: m["place"] for m in SLIDERS.finditer(sliders_page)},
+}
+html_sidebars = {"index": [], "WHICH_MODEL": [], "COLAB": [], "sliders": []}
 html_theme_options = {
     "logo": {
         "text": "scikit-learn basics",
@@ -51,7 +64,10 @@ html_theme_options = {
     "secondary_sidebar_items": {
         "index": [],
         "WHICH_MODEL": ["page-toc"],
+        "COLAB": ["page-toc"],
+        "sliders": ["page-toc"],
         "*/*": ["page-toc", "notebook-links"],
+        "*/solutions/*": ["page-toc", "notebook-links"],
     },
     "footer_start": ["copyright"],
     "footer_end": [],

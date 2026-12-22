@@ -14,6 +14,12 @@ NUMBER_OF_EXAMPLES short notebooks in simple English. Each one explains one idea
 
 Which model should I use?
 :::
+:::{button-ref} sliders
+:color: primary
+:outline:
+
+Move the sliders
+:::
 :::{button-ref} supervised_learning/01_linear_regression_basic_example
 :color: primary
 :outline:

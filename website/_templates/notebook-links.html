@@ -1,7 +1,15 @@
 {# Links under the table of contents of each example. #}
 {%- if not pagename.endswith("/index") %}
+{%- if pagename in sliders %}
+<div class="tocsection">
+  <a href="{{ pathto("sliders") }}#{{ sliders[pagename] }}"><i class="fa-solid fa-sliders"></i>Move the slider</a>
+</div>
+{%- endif %}
 <div class="tocsection">
   <a href="{{ repository }}/blob/main/{{ pagename }}.ipynb"><i class="fa-brands fa-github"></i>Open on GitHub</a>
+</div>
+<div class="tocsection">
+  <a href="{{ pathto("COLAB") }}"><i class="fa-solid fa-cloud"></i>Run it in Google Colab</a>
 </div>
 <div class="tocsection">
   <a href="{{ repository }}#quick-start"><i class="fa-solid fa-play"></i>Run it yourself</a>
