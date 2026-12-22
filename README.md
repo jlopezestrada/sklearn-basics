@@ -35,6 +35,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | <a href="unsupervised_learning/02_hierarchical_clustering.ipynb"><img src="images/02_hierarchical_clustering.png" width="320" alt="The family tree of 150 flowers, cut into three branches, beside the three groups on a map"></a> | **[Hierarchical clustering](unsupervised_learning/02_hierarchical_clustering.ipynb)**<br>A family tree of the data. Cut it where you want to get more or fewer groups. |
 | <a href="unsupervised_learning/03_dbscan_hdbscan.ipynb"><img src="images/03_dbscan_hdbscan.png" width="320" alt="K-means cuts the two moons in half, and DBSCAN follows both shapes and leaves the noise out"></a> | **[DBSCAN and HDBSCAN](unsupervised_learning/03_dbscan_hdbscan.ipynb)**<br>Groups with any shape, found by looking for crowds. The points that fit nowhere are marked as noise. |
 | <a href="unsupervised_learning/04_gaussian_mixtures.ipynb"><img src="images/04_gaussian_mixtures.png" width="320" alt="K-means cuts a long diagonal cloud, and a Gaussian mixture covers each cloud with its own oval"></a> | **[Gaussian mixtures](unsupervised_learning/04_gaussian_mixtures.ipynb)**<br>Oval clouds instead of round groups, with a probability for each point. |
+| <a href="unsupervised_learning/05_pca.ipynb"><img src="images/05_pca.png" width="320" alt="Ten handwritten digits rebuilt from 2, 10 and 30 numbers, each row sharper than the one before"></a> | **[Principal component analysis](unsupervised_learning/05_pca.ipynb)**<br>Digits rebuilt from a few numbers, a map of all of them, and a trick to clean noisy images. |
 
 ## Quick start
 
@@ -75,6 +76,7 @@ Unsupervised learning algorithms are used when the training data is not labeled,
 - [Hierarchical clustering](unsupervised_learning/02_hierarchical_clustering.ipynb)
 - [DBSCAN and HDBSCAN](unsupervised_learning/03_dbscan_hdbscan.ipynb)
 - [Gaussian mixtures](unsupervised_learning/04_gaussian_mixtures.ipynb)
+- [Principal component analysis](unsupervised_learning/05_pca.ipynb)
 
 ### 3. Semi-Supervised Learning
 Semi-supervised learning falls between supervised learning and unsupervised learning. In semi-supervised learning, the algorithm is trained on a small amount of labeled data supplemented by a large amount of unlabeled data. Directory: `semisupervised_learning/`
