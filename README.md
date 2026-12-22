@@ -37,6 +37,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | <a href="unsupervised_learning/04_gaussian_mixtures.ipynb"><img src="images/04_gaussian_mixtures.png" width="320" alt="K-means cuts a long diagonal cloud, and a Gaussian mixture covers each cloud with its own oval"></a> | **[Gaussian mixtures](unsupervised_learning/04_gaussian_mixtures.ipynb)**<br>Oval clouds instead of round groups, with a probability for each point. |
 | <a href="unsupervised_learning/05_pca.ipynb"><img src="images/05_pca.png" width="320" alt="Ten handwritten digits rebuilt from 2, 10 and 30 numbers, each row sharper than the one before"></a> | **[Principal component analysis](unsupervised_learning/05_pca.ipynb)**<br>Digits rebuilt from a few numbers, a map of all of them, and a trick to clean noisy images. |
 | <a href="unsupervised_learning/06_t_sne.ipynb"><img src="images/06_t_sne.png" width="320" alt="The same digits on two maps: mixed with PCA, and separated into islands with t-SNE"></a> | **[t-SNE](unsupervised_learning/06_t_sne.ipynb)**<br>Ten digits that separate into islands, and three things that these maps do not tell you. |
+| <a href="unsupervised_learning/07_anomaly_detection.ipynb"><img src="images/07_anomaly_detection.png" width="320" alt="Two maps of strangeness: one method ignores the points near a dense group, the other draws a tight ring around it"></a> | **[Anomaly detection](unsupervised_learning/07_anomaly_detection.ipynb)**<br>Find the points that look like no other, with two methods that do not always agree. |
 
 ## Quick start
 
@@ -79,6 +80,7 @@ Unsupervised learning algorithms are used when the training data is not labeled,
 - [Gaussian mixtures](unsupervised_learning/04_gaussian_mixtures.ipynb)
 - [Principal component analysis](unsupervised_learning/05_pca.ipynb)
 - [t-SNE](unsupervised_learning/06_t_sne.ipynb)
+- [Anomaly detection](unsupervised_learning/07_anomaly_detection.ipynb)
 
 ### 3. Semi-Supervised Learning
 Semi-supervised learning falls between supervised learning and unsupervised learning. In semi-supervised learning, the algorithm is trained on a small amount of labeled data supplemented by a large amount of unlabeled data. Directory: `semisupervised_learning/`
