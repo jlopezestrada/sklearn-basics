@@ -6,6 +6,8 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 
 <p align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Scikit_learn_logo_small.svg/2560px-Scikit_learn_logo_small.svg.png" width="300px"></p>
 
+**Not sure where to start?** Answer two questions in [Which model should I use?](WHICH_MODEL.md)
+
 ## Gallery
 
 | Example | What you will see |
@@ -117,6 +119,19 @@ Training a model is only half of the work. This category covers how to measure w
 New charts use the shared style in `style.mplstyle`. Before opening a pull request, install the development tools with `pip install -r requirements-dev.txt` and run `ruff check .` and `ruff format .`. Then run your notebook from top to bottom, for example with `jupyter nbconvert --to notebook --execute --inplace path/to/notebook.ipynb`.
 
 The workflow in `.github/workflows/notebooks.yml` checks the format and runs every notebook on Python 3.12 and 3.14. It does not start by itself. To start it, open the **Actions** tab, choose **Notebooks** and press **Run workflow**.
+
+## Website
+
+The folder `website/` turns the notebooks, the READMEs and the gallery into a website with a search box. It shows the charts saved in the notebooks, so it does not run anything. To see it on your computer, with Python 3.13 or newer:
+
+```bash
+pip install -r website/requirements.txt
+python website/build.py
+```
+
+Then open `website/_build/html/index.html`. To add an example to the website, add it to the gallery of this README. The build stops if a notebook is missing there, or if a link between two pages is broken.
+
+To publish the website, open the **Actions** tab, choose **Website** and press **Run workflow**. Like the other workflow, it does not start by itself.
 
 # License
 ![GitHub](https://img.shields.io/github/license/jlopezestrada/sklearn-basics)

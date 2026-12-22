@@ -1,0 +1,7 @@
+# To build the website. Sphinx 9.2 needs Python 3.13 or newer.
+sphinx==9.2.0
+myst-nb==1.4.0
+pydata-sphinx-theme==0.25.0
+sphinx-design==0.8.0
+sphinxcontrib-mermaid==2.1.1
+sphinx-copybutton==0.5.2
