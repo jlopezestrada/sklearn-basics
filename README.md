@@ -17,6 +17,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | <a href="supervised_learning/04_logistic_regression.ipynb"><img src="images/04_logistic_regression.png" width="320" alt="Three coloured regions, one per species, that turn pale near the borders between them"></a> | **[Logistic regression](supervised_learning/04_logistic_regression.ipynb)**<br>Which species of flower is it, and how sure is the model? Your first classifier. |
 | <a href="supervised_learning/05_nearest_neighbours.ipynb"><img src="images/05_nearest_neighbours.png" width="320" alt="Three maps of the same points: wild islands with one neighbour, a clean wave with 15, a blurred border with 100"></a> | **[K-nearest neighbours](supervised_learning/05_nearest_neighbours.ipynb)**<br>The closest points vote. See how the number of voters shapes the border, and why scaling matters. |
 | <a href="supervised_learning/06_support_vector_machines.ipynb"><img src="images/06_support_vector_machines.png" width="320" alt="The same ring of points separated with a straight line, a circle and a smooth curve"></a> | **[Support vector machines](supervised_learning/06_support_vector_machines.ipynb)**<br>The widest street between two classes, and the kernel trick that lets it bend. |
+| <a href="supervised_learning/07_decision_trees.ipynb"><img src="images/07_decision_trees.png" width="320" alt="A small decision tree beside the three coloured regions it creates"></a> | **[Decision trees](supervised_learning/07_decision_trees.ipynb)**<br>Two questions are enough to tell three species apart. See the tree and the regions it cuts. |
 
 ## Quick start
 
@@ -44,6 +45,7 @@ This category includes algorithms where the model is trained on a labeled datase
 - [Logistic regression](supervised_learning/04_logistic_regression.ipynb)
 - [K-nearest neighbours](supervised_learning/05_nearest_neighbours.ipynb)
 - [Support vector machines](supervised_learning/06_support_vector_machines.ipynb)
+- [Decision trees](supervised_learning/07_decision_trees.ipynb)
 
 ### 2. Unsupervised Learning
 Unsupervised learning algorithms are used when the training data is not labeled, and the system tries to learn the patterns and the structure from the data without any explicit instructions. Directory: `unsupervised_learning/`
