@@ -1,0 +1,24 @@
+# Shared look for every chart. Use it with plt.style.use("../style.mplstyle").
+# The first three colours stay distinguishable with colour-vision deficiency.
+axes.prop_cycle: cycler("color", ["0072B2", "D55E00", "009E73"])
+
+figure.figsize: 9, 5.5
+figure.dpi: 100
+figure.constrained_layout.use: True
+
+axes.spines.top: False
+axes.spines.right: False
+axes.grid: True
+axes.axisbelow: True
+axes.titlesize: 14
+axes.titleweight: bold
+axes.titlelocation: left
+axes.labelsize: 12
+figure.titlesize: 16
+figure.titleweight: bold
+axes.edgecolor: 666666
+grid.color: E6E6E6
+
+lines.linewidth: 2
+lines.markersize: 7
+legend.frameon: False

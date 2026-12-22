@@ -1,0 +1,3 @@
+[lint]
+# E, F: errors. I: import order. UP: current Python syntax. NPY: current NumPy API.
+extend-select = ["I", "UP", "NPY201"]
