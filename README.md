@@ -26,6 +26,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | <a href="model_evaluation/01_cross_validation.ipynb"><img src="images/01_cross_validation.png" width="320" alt="Five rounds of cross-validation, each one with a different fold as the test, and the score of each round"></a> | **[Cross-validation](model_evaluation/01_cross_validation.ipynb)**<br>One test depends on luck. See how five tests give a score that you can trust. |
 | <a href="model_evaluation/02_classification_metrics.ipynb"><img src="images/02_classification_metrics.png" width="320" alt="Three confusion matrices of the same model: a low threshold finds more tumours, a high one gives fewer false alarms"></a> | **[Classification metrics](model_evaluation/02_classification_metrics.ipynb)**<br>Accuracy is not enough. Two kinds of mistakes, and one threshold that exchanges them. |
 | <a href="model_evaluation/03_learning_validation_curves.ipynb"><img src="images/03_learning_validation_curves.png" width="320" alt="Three learning curves: two lines that meet low, two lines far apart, and two lines that meet high"></a> | **[Learning and validation curves](model_evaluation/03_learning_validation_curves.ipynb)**<br>More data or another model? Two charts that tell you what to do next. |
+| <a href="model_evaluation/04_feature_scaling.ipynb"><img src="images/04_feature_scaling.png" width="320" alt="The same wines before scaling, squeezed into a vertical line, and after scaling, in three groups"></a> | **[Feature scaling](model_evaluation/04_feature_scaling.ipynb)**<br>What your model really sees when one column has big numbers and another has small ones. |
 
 ## Quick start
 
@@ -71,6 +72,7 @@ Training a model is only half of the work. This category covers how to measure w
 - [Cross-validation](model_evaluation/01_cross_validation.ipynb)
 - [Classification metrics](model_evaluation/02_classification_metrics.ipynb)
 - [Learning and validation curves](model_evaluation/03_learning_validation_curves.ipynb)
+- [Feature scaling](model_evaluation/04_feature_scaling.ipynb)
 
 ## How each notebook is organised
 
