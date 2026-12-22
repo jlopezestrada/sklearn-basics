@@ -6,7 +6,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 
 <p align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Scikit_learn_logo_small.svg/2560px-Scikit_learn_logo_small.svg.png" width="300px"></p>
 
-**[Read it as a website](https://jlopezestrada.github.io/sklearn-basics/)**, with a page for each example and a search box.
+**[Read it as a website](https://jlopezestrada.github.io/sklearn-basics/)**, with a page for each example, a search box and [sliders to play with the models](https://jlopezestrada.github.io/sklearn-basics/sliders.html).
 
 **Not sure where to start?** Answer two questions in [Which model should I use?](WHICH_MODEL.md)
 
@@ -136,6 +136,8 @@ python website/build.py
 ```
 
 Then open `website/_build/html/index.html`. To add an example to the website, add it to the gallery of this README and write its solutions. The build stops if one of them is missing, or if a link between two pages is broken.
+
+The page with sliders cannot train models, so `python website/sliders.py` trains them before and saves the results in `website/_static/sliders-data.js`. Run it again only if you change a slider.
 
 To publish the changes, open the **Actions** tab, choose **Website** and press **Run workflow**. Like the other workflow, it does not start by itself.
 

@@ -28,6 +28,7 @@ CATEGORIES = {
 }
 GUIDE = "WHICH_MODEL"
 COLAB = "COLAB"
+SLIDERS = "sliders"
 
 # The page with the list of solutions of each category.
 SOLUTIONS = """# Solutions
@@ -116,7 +117,7 @@ def write_home(notebooks):
                 f"{card['caption']}\n:::\n"
             )
         home += "::::\n"
-    menu = [f"Which model? <{GUIDE}>"]
+    menu = [f"Which model? <{GUIDE}>", f"Sliders <{SLIDERS}>"]
     menu += [f"{name} <{folder}/index>" for folder, name in CATEGORIES.items()]
     home += "\n```{toctree}\n:hidden:\n\n" + "\n".join(menu) + "\n```\n"
     (SOURCE / "index.md").write_text(home, encoding="utf-8")
@@ -132,6 +133,7 @@ def main():
     (SOURCE / f"{COLAB}.md").write_text(
         f"---\norphan: true\n---\n\n{colab}", encoding="utf-8"
     )
+    copy_page(WEBSITE / f"{SLIDERS}.md", SOURCE / f"{SLIDERS}.md")
     notebooks = [path for folder in CATEGORIES for path in copy_category(folder)]
     write_home(notebooks)
     # -W makes the build fail if there is a problem, such as a broken link between pages.
