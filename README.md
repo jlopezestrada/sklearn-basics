@@ -76,7 +76,9 @@ Training a model is only half of the work. This category covers how to measure w
 6. What happens when you change the main setting
 7. Exercises to try yourself
 
-New charts use the shared style in `style.mplstyle`. Before opening a pull request, install the development tools with `pip install -r requirements-dev.txt` and run `ruff check .` and `ruff format .`. Each pull request runs every notebook from top to bottom.
+New charts use the shared style in `style.mplstyle`. Before opening a pull request, install the development tools with `pip install -r requirements-dev.txt` and run `ruff check .` and `ruff format .`. Then run your notebook from top to bottom, for example with `jupyter nbconvert --to notebook --execute --inplace path/to/notebook.ipynb`.
+
+The workflow in `.github/workflows/notebooks.yml` checks the format and runs every notebook on Python 3.12 and 3.14. It does not start by itself. To start it, open the **Actions** tab, choose **Notebooks** and press **Run workflow**.
 
 # License
 ![GitHub](https://img.shields.io/github/license/jlopezestrada/sklearn-basics)
