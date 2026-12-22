@@ -22,6 +22,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | <a href="supervised_learning/09_gradient_boosting.ipynb"><img src="images/09_gradient_boosting.png" width="320" alt="The prediction after 1, 10 and 50 rounds, with the remaining errors below, which shrink to noise"></a> | **[Gradient boosting](supervised_learning/09_gradient_boosting.ipynb)**<br>Each tree corrects the errors of the ones before. Watch the errors disappear, and learn when to stop. |
 | <a href="supervised_learning/10_naive_bayes.ipynb"><img src="images/10_naive_bayes.png" width="320" alt="A bell curve for each species over its flowers, and oval rings around each group on a map"></a> | **[Naive Bayes](supervised_learning/10_naive_bayes.ipynb)**<br>What does a typical flower of each species look like? A very fast model, and the kind of problem it cannot solve. |
 | <a href="supervised_learning/11_neural_networks.ipynb"><img src="images/11_neural_networks.png" width="320" alt="The two moons separated with 1, 4 and 50 neurons: a straight border, a zigzag and a detailed shape"></a> | **[Neural networks](supervised_learning/11_neural_networks.ipynb)**<br>Every neuron adds a fold to the border. See how a network learns, and what its neurons look at. |
+| <a href="supervised_learning/12_classifier_comparison.ipynb"><img src="images/12_classifier_comparison.png" width="320" alt="Eight classifiers on three problems, each one drawing a different border between the same points"></a> | **[Which classifier should I use?](supervised_learning/12_classifier_comparison.ipynb)**<br>Eight models side by side on the same data, and a short guide to choose one. |
 
 ## Quick start
 
@@ -41,7 +42,7 @@ Then open any notebook in the category folders and run it from top to bottom.
 ## Categories
 
 ### 1. Supervised Learning
-This category includes algorithms where the model is trained on a labeled dataset, which means that each training sample is paired with the output it should predict. Examples include regression and classification algorithms. Directory: `supervised_learning/`
+This category includes algorithms where the model is trained on a labeled dataset, which means that each training sample is paired with the output it should predict. Examples include regression and classification algorithms. Start with the [introduction to supervised learning](supervised_learning/README.md). Directory: `supervised_learning/`
 - [Linear regression on synthetic data](supervised_learning/01_linear_regression_basic_example.ipynb)
 - [Linear regression on California housing prices](supervised_learning/01_linear_regression_ch_example.ipynb) (downloads the data the first time)
 - [Polynomial regression and overfitting](supervised_learning/02_polynomial_regression.ipynb)
@@ -54,6 +55,7 @@ This category includes algorithms where the model is trained on a labeled datase
 - [Gradient boosting](supervised_learning/09_gradient_boosting.ipynb)
 - [Naive Bayes](supervised_learning/10_naive_bayes.ipynb)
 - [Neural networks](supervised_learning/11_neural_networks.ipynb)
+- [Which classifier should I use?](supervised_learning/12_classifier_comparison.ipynb)
 
 ### 2. Unsupervised Learning
 Unsupervised learning algorithms are used when the training data is not labeled, and the system tries to learn the patterns and the structure from the data without any explicit instructions. Directory: `unsupervised_learning/`
