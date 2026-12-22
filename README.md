@@ -2,6 +2,8 @@
 ![GitHub issues](https://img.shields.io/github/issues/jlopezestrada/sklearn-basics)
 
 # Scikit-learn basics
+**English** | [Español](es/README.md)
+
 A repository containing examples of Scikit-learn usage in Python for machine learning applications.
 
 <p align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Scikit_learn_logo_small.svg/2560px-Scikit_learn_logo_small.svg.png" width="300px"></p>

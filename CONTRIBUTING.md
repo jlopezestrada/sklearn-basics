@@ -2,7 +2,7 @@
 
 Thank you for your interest! You can help in many ways, and small ones count too.
 
-- **Something is wrong or hard to understand?** [Open an issue](https://github.com/jlopezestrada/sklearn-basics/issues/new). Say which notebook it is and what confused you.
+- **Something is wrong or hard to understand?** [Open an issue](https://github.com/jlopezestrada/sklearn-basics/issues/new). Say which notebook it is and what confused you. You can write in English or in Spanish.
 - **You want to correct something?** Open a pull request.
 - **You have an idea for a new example?** Open an issue first, so that we can agree on it before you write it.
 
@@ -47,6 +47,20 @@ Some rules keep the notebooks similar:
 - [ ] A line in the README of its category, and its place in the [learning path](LEARNING_PATH.md)
 - [ ] If it is a new model, a place for it in [Which model should I use?](WHICH_MODEL.md)
 
+## The Spanish edition
+
+The folder `es/` has the same files with the same names. In the notebooks the code is the same, and only the texts and the comments change. If you don't speak Spanish, change only the English files, and say so in your pull request. Somebody can translate them later. This program tells what is missing or out of date:
+
+```bash
+python es/check.py
+```
+
+After you translate a file, write it down like this:
+
+```bash
+python es/check.py --done supervised_learning/01_linear_regression_basic_example.ipynb
+```
+
 ## Before you open a pull request
 
 Check the code, and run your notebook from top to bottom:
@@ -57,19 +71,19 @@ ruff format .
 jupyter nbconvert --to notebook --execute --inplace path/to/notebook.ipynb
 ```
 
-The workflow **Notebooks** runs all the notebooks on Python 3.12 and 3.14. It does not start by itself, to save minutes of GitHub Actions. The owner of the repository starts it in the **Actions** tab with **Run workflow**.
+The workflow **Notebooks** runs all the English notebooks on Python 3.12 and 3.14, and checks that the Spanish ones have the same code. It does not start by itself, to save minutes of GitHub Actions. The owner of the repository starts it in the **Actions** tab with **Run workflow**.
 
 ## The website
 
-The folder `website/` turns the notebooks, the READMEs and the gallery into [the website](https://jlopezestrada.github.io/sklearn-basics/). It shows the charts saved in the notebooks, so it does not run them. To see it on your computer, with Python 3.13 or newer:
+The folder `website/` turns the notebooks, the READMEs and the gallery into [the website](https://jlopezestrada.github.io/sklearn-basics/), in both languages. It shows the charts saved in the notebooks, so it does not run them. To see it on your computer, with Python 3.13 or newer:
 
 ```bash
 pip install -r website/requirements.txt
 python website/build.py
 ```
 
-Then open `website/_build/html/index.html`. The build stops if an example has no row in the gallery or no solutions, or if a link between two pages is broken.
+Then open `website/_build/html/index.html`. The Spanish version is in `website/_build/html/es/index.html`. The build stops if an example has no row in the gallery or no solutions, or if a link between two pages is broken.
 
-The page with sliders cannot train models. For this reason, `python website/sliders.py` trains them before and saves the results in `website/_static/sliders-data.js`. Run it again only if you change a slider.
+The page with sliders cannot train models. For this reason, `python website/sliders.py` trains them before and saves the results in `website/_static/sliders-data.js`. Run it again only if you change a slider. The texts of the sliders are in `website/_static/sliders-text.js`.
 
 The website changes only when the owner starts the workflow **Website** in the **Actions** tab.

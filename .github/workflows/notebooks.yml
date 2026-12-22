@@ -25,6 +25,8 @@ jobs:
       - run: pip install -r requirements-dev.txt
       - run: ruff check .
       - run: ruff format --check .
+      # The Spanish notebooks must have the same code as the English ones.
+      - run: python es/check.py
 
   run:
     name: Run on Python ${{ matrix.python-version }}
@@ -47,10 +49,11 @@ jobs:
         with:
           path: ~/scikit_learn_data
           key: scikit-learn-data-v1
+      # The ones in es/ have the same code, so running them again would only cost minutes.
       - name: Run every notebook from top to bottom
         env:
           # scikit-learn announces removed or renamed options with FutureWarning.
           PYTHONWARNINGS: error::FutureWarning
         run: |
-          git ls-files -z '*.ipynb' |
+          git ls-files -z '*.ipynb' ':!es' |
             xargs -0 jupyter nbconvert --to notebook --execute --output-dir "$RUNNER_TEMP/executed"
