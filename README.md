@@ -18,6 +18,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | <a href="supervised_learning/05_nearest_neighbours.ipynb"><img src="images/05_nearest_neighbours.png" width="320" alt="Three maps of the same points: wild islands with one neighbour, a clean wave with 15, a blurred border with 100"></a> | **[K-nearest neighbours](supervised_learning/05_nearest_neighbours.ipynb)**<br>The closest points vote. See how the number of voters shapes the border, and why scaling matters. |
 | <a href="supervised_learning/06_support_vector_machines.ipynb"><img src="images/06_support_vector_machines.png" width="320" alt="The same ring of points separated with a straight line, a circle and a smooth curve"></a> | **[Support vector machines](supervised_learning/06_support_vector_machines.ipynb)**<br>The widest street between two classes, and the kernel trick that lets it bend. |
 | <a href="supervised_learning/07_decision_trees.ipynb"><img src="images/07_decision_trees.png" width="320" alt="A small decision tree beside the three coloured regions it creates"></a> | **[Decision trees](supervised_learning/07_decision_trees.ipynb)**<br>Two questions are enough to tell three species apart. See the tree and the regions it cuts. |
+| <a href="supervised_learning/08_random_forests.ipynb"><img src="images/08_random_forests.png" width="320" alt="The same points with 1, 5 and 100 trees: hard thin boxes turn into a soft border"></a> | **[Random forests](supervised_learning/08_random_forests.ipynb)**<br>Many different trees vote. The border gets smoother and the model knows when it is not sure. |
 
 ## Quick start
 
@@ -46,6 +47,7 @@ This category includes algorithms where the model is trained on a labeled datase
 - [K-nearest neighbours](supervised_learning/05_nearest_neighbours.ipynb)
 - [Support vector machines](supervised_learning/06_support_vector_machines.ipynb)
 - [Decision trees](supervised_learning/07_decision_trees.ipynb)
+- [Random forests](supervised_learning/08_random_forests.ipynb)
 
 ### 2. Unsupervised Learning
 Unsupervised learning algorithms are used when the training data is not labeled, and the system tries to learn the patterns and the structure from the data without any explicit instructions. Directory: `unsupervised_learning/`
