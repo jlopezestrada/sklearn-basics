@@ -34,6 +34,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | <a href="unsupervised_learning/01_k_means.ipynb"><img src="images/01_k_means.png" width="320" alt="Four centres leave one corner and travel until each one is in the middle of a group"></a> | **[K-means](unsupervised_learning/01_k_means.ipynb)**<br>Watch the centres move until they find the groups, and learn how many groups to ask for. |
 | <a href="unsupervised_learning/02_hierarchical_clustering.ipynb"><img src="images/02_hierarchical_clustering.png" width="320" alt="The family tree of 150 flowers, cut into three branches, beside the three groups on a map"></a> | **[Hierarchical clustering](unsupervised_learning/02_hierarchical_clustering.ipynb)**<br>A family tree of the data. Cut it where you want to get more or fewer groups. |
 | <a href="unsupervised_learning/03_dbscan_hdbscan.ipynb"><img src="images/03_dbscan_hdbscan.png" width="320" alt="K-means cuts the two moons in half, and DBSCAN follows both shapes and leaves the noise out"></a> | **[DBSCAN and HDBSCAN](unsupervised_learning/03_dbscan_hdbscan.ipynb)**<br>Groups with any shape, found by looking for crowds. The points that fit nowhere are marked as noise. |
+| <a href="unsupervised_learning/04_gaussian_mixtures.ipynb"><img src="images/04_gaussian_mixtures.png" width="320" alt="K-means cuts a long diagonal cloud, and a Gaussian mixture covers each cloud with its own oval"></a> | **[Gaussian mixtures](unsupervised_learning/04_gaussian_mixtures.ipynb)**<br>Oval clouds instead of round groups, with a probability for each point. |
 
 ## Quick start
 
@@ -73,6 +74,7 @@ Unsupervised learning algorithms are used when the training data is not labeled,
 - [K-means](unsupervised_learning/01_k_means.ipynb)
 - [Hierarchical clustering](unsupervised_learning/02_hierarchical_clustering.ipynb)
 - [DBSCAN and HDBSCAN](unsupervised_learning/03_dbscan_hdbscan.ipynb)
+- [Gaussian mixtures](unsupervised_learning/04_gaussian_mixtures.ipynb)
 
 ### 3. Semi-Supervised Learning
 Semi-supervised learning falls between supervised learning and unsupervised learning. In semi-supervised learning, the algorithm is trained on a small amount of labeled data supplemented by a large amount of unlabeled data. Directory: `semisupervised_learning/`
