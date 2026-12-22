@@ -1,0 +1,7 @@
+{# A link to the same page in the other language, or to its first page if it has no translation. #}
+{%- set page = pagename if pagename in other_pages or pagename in ("search", "genindex") else "index" %}
+{%- if language == "es" %}
+<a class="nav-link language-switch" href="{{ content_root }}../{{ page }}.html" lang="en" hreflang="en">English</a>
+{%- else %}
+<a class="nav-link language-switch" href="{{ content_root }}es/{{ page }}.html" lang="es" hreflang="es">Español</a>
+{%- endif %}

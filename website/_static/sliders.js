@@ -1,4 +1,5 @@
-// Draws the page with sliders. The data comes from sliders-data.js, made by website/sliders.py.
+// Draws the page with sliders. The data comes from sliders-data.js, made by website/sliders.py,
+// and the texts of both languages are in sliders-text.js.
 (() => {
   const BLUE = "#0072B2";
   const ORANGE = "#D55E00";
@@ -7,47 +8,7 @@
   const GREY = "#767676";
   const GROUPS = [BLUE, ORANGE, GREEN, "#CC79A7", "#56B4E9", "#E69F00"];
 
-  // What the reader sees, for each part of the slider: [last value, text].
-  const NOTES = {
-    polynomial: [
-      [2, "Too simple. The curve cannot follow the wave, so both errors are high."],
-      [4, "About right. The curve is close to the dashed line, and the test error is low."],
-      [10, "The training error is lower than before, but the test error is higher. The curve starts to follow the noise."],
-      [14, "Too flexible. The curve bends more and more at the ends, where there are few points."],
-      [15, "It overfits. This is the lowest training error of all, and the worst test error."],
-    ],
-    neighbours: [
-      [1, "Too wild. Every training point owns the area around it, so the training accuracy is perfect and tells us nothing."],
-      [5, "The islands are smaller, but some noisy points still win their area."],
-      [51, "About right. The noise loses the vote, and the shape of the moons stays."],
-      [151, "Too smooth. So many points vote that the shape of the moons disappears."],
-    ],
-    tree: [
-      [1, "One question makes one straight cut. It is too simple."],
-      [4, "A few questions are enough to find the main shape of the moons."],
-      [8, "New thin regions appear around a few points. The test accuracy almost does not change."],
-      [12, "The tree learns almost all its training points by heart, but it is not better with new points."],
-    ],
-    boosting: [
-      [3, "Just a few small trees. The curve is almost flat."],
-      [20, "Each round brings the curve closer to the wave."],
-      [60, "About right. The test error is close to its lowest value."],
-      [200, "The curve gets small steps that come from the noise, and the test error starts to rise."],
-      [500, "It overfits. The training error is very low, and the test error continues to rise."],
-    ],
-    kmeans: [
-      [1, "The start. The four centres are on the left, so the groups make no sense."],
-      [5, "The centres travel to the right, each one to the middle of its points."],
-      [6, "The centres are almost in their final place, and few points change their group."],
-      [8, "No point changes its group any more, so the model has finished."],
-    ],
-    dbscan: [
-      [0.05, "The circle is so small that no point has enough neighbours. Everything is noise."],
-      [0.11, "Too small. The moons break into many pieces."],
-      [0.19, "It finds the two moons, and the lonely points are noise."],
-      [0.35, "Too big. The circle crosses the space between the moons, and they become one group."],
-    ],
-  };
+  const TEXT = window.SLIDER_TEXT[document.documentElement.lang] || window.SLIDER_TEXT.en;
 
   const create = (tag, parent, className, text) => {
     const element = document.createElement(tag);
@@ -154,9 +115,9 @@
       });
       drawLine(context, [cut, cut], [0, height], DARK, [], 2);
       context.fillStyle = DARK;
-      context.fillText("Benign tumours", 10, toY(0.93));
-      context.fillText("Malignant tumours", 10, toY(0.47));
-      const text = "The model says malignant →";
+      context.fillText(TEXT.benign, 10, toY(0.93));
+      context.fillText(TEXT.malignant, 10, toY(0.47));
+      const text = TEXT.saysMalignant;
       const fits = cut + 8 + context.measureText(text).width < width;
       if (fits) context.fillText(text, cut + 8, height - 10);
     },
@@ -196,7 +157,7 @@
 
     const outputs = slider.sliders.map(({ name: setting, values }, i) => {
       const label = create("label", panel, "slider-label");
-      create("code", label, "", setting);
+      create("code", label, "", TEXT.settings[setting] || setting);
       const output = create("output", label);
       const input = create("input", label);
       input.type = "range";
@@ -208,7 +169,7 @@
       return { input, output };
     });
     const scores = create("div", panel, "slider-scores");
-    const scoreCanvas = name in NOTES && !slider.score ? null : create("canvas", panel, "slider-small");
+    const scoreCanvas = name in TEXT.notes && !slider.score ? null : create("canvas", panel, "slider-small");
     if (scoreCanvas) scoreCanvas.setAttribute("aria-hidden", "true");
     const note = create("p", panel, "slider-note");
     note.setAttribute("aria-live", "polite");
@@ -241,26 +202,26 @@
       const value = slider.sliders[last].values[position[last]];
       if (name === "threshold") {
         const { found, missed, alarms } = count(value);
-        return `It finds ${found} of the ${found + missed} malignant tumours, misses ${missed}, and gives ${alarms} false alarms.`;
+        return TEXT.threshold(found, found + missed, missed, alarms);
       }
       if (name === "vectors") {
         const C = slider.sliders[0].values[position[0]];
         const frame = slider.frames[frameNumber(position)];
-        if (frame.train < 0.6) return "The model gives the same answer everywhere. Try a larger C.";
-        if (value >= 50) return "Each point only looks at itself, so the map is full of islands. It overfits.";
-        if (value === 0.01 || (value === 0.1 && C <= 10)) return "The border is almost a straight line. It cannot follow the shape of the moons.";
-        if (C * value >= 500) return "The border makes strange turns to get single points right. It starts to overfit.";
-        return "The border follows the shape of the moons and ignores most of the noise.";
+        if (frame.train < 0.6) return TEXT.vectors.same;
+        if (value >= 50) return TEXT.vectors.islands;
+        if (value === 0.01 || (value === 0.1 && C <= 10)) return TEXT.vectors.straight;
+        if (C * value >= 500) return TEXT.vectors.strange;
+        return TEXT.vectors.good;
       }
-      return NOTES[name].find(([limit]) => value <= limit)[1];
+      return TEXT.notes[name].find(([limit]) => value <= limit)[1];
     };
 
     const drawSmallChart = () => {
       if (name === "threshold") {
         const all = slider.sliders[0].values.map(count);
         const now = all[position[0]];
-        showScore("Recall", now.recall.toFixed(2), ORANGE, true);
-        showScore("Precision", now.precision.toFixed(2), BLUE, false);
+        showScore(TEXT.recall, now.recall.toFixed(2), ORANGE, true);
+        showScore(TEXT.precision, now.precision.toFixed(2), BLUE, false);
         const lines = [
           { values: all.map((c) => c.precision), color: BLUE },
           { values: all.map((c) => c.recall), color: ORANGE, square: true },
@@ -271,12 +232,12 @@
       if (!slider.score) {
         const { groups } = slider.frames[position[0]];
         if (name === "dbscan") {
-          showScore("Groups", new Set(groups.filter((group) => group >= 0)).size);
-          showScore("Points without a group", groups.filter((group) => group < 0).length);
+          showScore(TEXT.groups, new Set(groups.filter((group) => group >= 0)).size);
+          showScore(TEXT.noise, groups.filter((group) => group < 0).length);
         } else if (position[0] > 0) {
           const before = slider.frames[position[0] - 1].groups;
           const moved = groups.filter((group, i) => group !== before[i]).length;
-          showScore("Points that changed their group", moved);
+          showScore(TEXT.moved, moved);
         }
         return;
       }
@@ -285,8 +246,8 @@
         (_, i) => slider.frames[frameNumber([...position.slice(0, last), i])]
       );
       const now = row[position[last]];
-      showScore("Training", now.train.toFixed(3), BLUE, false);
-      showScore("Test", now.test.toFixed(3), ORANGE, true);
+      showScore(TEXT.training, now.train.toFixed(3), BLUE, false);
+      showScore(TEXT.test, now.test.toFixed(3), ORANGE, true);
       const lines = [
         { values: row.map((frame) => frame.train), color: BLUE },
         { values: row.map((frame) => frame.test), color: ORANGE, square: true },
@@ -311,10 +272,10 @@
       charts[slider.kind](size.context, toX, toY, slider, frame, size);
 
       scores.replaceChildren();
-      if (slider.score) create("div", scores, "slider-title", slider.score);
+      if (slider.score) create("div", scores, "slider-title", TEXT.scores[slider.score]);
       drawSmallChart();
       note.textContent = describe();
-      canvas.setAttribute("aria-label", `Chart. ${note.textContent}`);
+      canvas.setAttribute("aria-label", `${TEXT.chart} ${note.textContent}`);
     }
 
     // The maps are small pictures inside the data. They are ready almost at once.

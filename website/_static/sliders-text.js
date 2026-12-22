@@ -1,0 +1,133 @@
+// Every text of the page with sliders, in each language of the website.
+// notes: what the reader sees for each part of a slider, as [last value, text].
+window.SLIDER_TEXT = {
+  en: {
+    chart: "Chart.",
+    benign: "Benign tumours",
+    malignant: "Malignant tumours",
+    saysMalignant: "The model says malignant →",
+    recall: "Recall",
+    precision: "Precision",
+    training: "Training",
+    test: "Test",
+    groups: "Groups",
+    noise: "Points without a group",
+    moved: "Points that changed their group",
+    scores: { "Error (RMSE)": "Error (RMSE)", Accuracy: "Accuracy" },
+    settings: {},
+    threshold: (found, all, missed, alarms) =>
+      `It finds ${found} of the ${all} malignant tumours, misses ${missed}, and gives ${alarms} false alarms.`,
+    vectors: {
+      same: "The model gives the same answer everywhere. Try a larger C.",
+      islands: "Each point only looks at itself, so the map is full of islands. It overfits.",
+      straight: "The border is almost a straight line. It cannot follow the shape of the moons.",
+      strange: "The border makes strange turns to get single points right. It starts to overfit.",
+      good: "The border follows the shape of the moons and ignores most of the noise.",
+    },
+    notes: {
+      polynomial: [
+        [2, "Too simple. The curve cannot follow the wave, so both errors are high."],
+        [4, "About right. The curve is close to the dashed line, and the test error is low."],
+        [10, "The training error is lower than before, but the test error is higher. The curve starts to follow the noise."],
+        [14, "Too flexible. The curve bends more and more at the ends, where there are few points."],
+        [15, "It overfits. This is the lowest training error of all, and the worst test error."],
+      ],
+      neighbours: [
+        [1, "Too wild. Every training point owns the area around it, so the training accuracy is perfect and tells us nothing."],
+        [5, "The islands are smaller, but some noisy points still win their area."],
+        [51, "About right. The noise loses the vote, and the shape of the moons stays."],
+        [151, "Too smooth. So many points vote that the shape of the moons disappears."],
+      ],
+      tree: [
+        [1, "One question makes one straight cut. It is too simple."],
+        [4, "A few questions are enough to find the main shape of the moons."],
+        [8, "New thin regions appear around a few points. The test accuracy almost does not change."],
+        [12, "The tree learns almost all its training points by heart, but it is not better with new points."],
+      ],
+      boosting: [
+        [3, "Just a few small trees. The curve is almost flat."],
+        [20, "Each round brings the curve closer to the wave."],
+        [60, "About right. The test error is close to its lowest value."],
+        [200, "The curve gets small steps that come from the noise, and the test error starts to rise."],
+        [500, "It overfits. The training error is very low, and the test error continues to rise."],
+      ],
+      kmeans: [
+        [1, "The start. The four centres are on the left, so the groups make no sense."],
+        [5, "The centres travel to the right, each one to the middle of its points."],
+        [6, "The centres are almost in their final place, and few points change their group."],
+        [8, "No point changes its group any more, so the model has finished."],
+      ],
+      dbscan: [
+        [0.05, "The circle is so small that no point has enough neighbours. Everything is noise."],
+        [0.11, "Too small. The moons break into many pieces."],
+        [0.19, "It finds the two moons, and the lonely points are noise."],
+        [0.35, "Too big. The circle crosses the space between the moons, and they become one group."],
+      ],
+    },
+  },
+
+  es: {
+    chart: "Gráfico.",
+    benign: "Tumores benignos",
+    malignant: "Tumores malignos",
+    saysMalignant: "El modelo dice maligno →",
+    recall: "Exhaustividad",
+    precision: "Precisión",
+    training: "Entrenamiento",
+    test: "Prueba",
+    groups: "Grupos",
+    noise: "Puntos sin grupo",
+    moved: "Puntos que cambiaron de grupo",
+    scores: { "Error (RMSE)": "Error (RMSE)", Accuracy: "Exactitud" },
+    settings: { step: "paso", threshold: "umbral" },
+    threshold: (found, all, missed, alarms) =>
+      `Encuentra ${found} de los ${all} tumores malignos, se le escapan ${missed}, y da ${alarms} falsas alarmas.`,
+    vectors: {
+      same: "El modelo da la misma respuesta en todas partes. Prueba con una C más grande.",
+      islands: "Cada punto solo se mira a sí mismo, así que el mapa está lleno de islas. Sobreajusta.",
+      straight: "La frontera es casi una línea recta. No puede seguir la forma de las lunas.",
+      strange: "La frontera hace giros raros para acertar puntos sueltos. Empieza a sobreajustar.",
+      good: "La frontera sigue la forma de las lunas e ignora casi todo el ruido.",
+    },
+    notes: {
+      polynomial: [
+        [2, "Demasiado simple. La curva no puede seguir la onda, así que los dos errores son altos."],
+        [4, "Adecuado. La curva está cerca de la línea discontinua, y el error de prueba es bajo."],
+        [10, "El error de entrenamiento es más bajo que antes, pero el de prueba es más alto. La curva empieza a seguir el ruido."],
+        [14, "Demasiado flexible. La curva se dobla cada vez más en los extremos, donde hay pocos puntos."],
+        [15, "Sobreajusta. Este es el error de entrenamiento más bajo de todos, y el peor error de prueba."],
+      ],
+      neighbours: [
+        [1, "Demasiado salvaje. Cada punto de entrenamiento es dueño de lo que lo rodea, así que la exactitud de entrenamiento es perfecta y no nos dice nada."],
+        [5, "Las islas son más pequeñas, pero algunos puntos con ruido todavía ganan su zona."],
+        [51, "Adecuado. El ruido pierde la votación, y la forma de las lunas se mantiene."],
+        [151, "Demasiado suave. Votan tantos puntos que la forma de las lunas desaparece."],
+      ],
+      tree: [
+        [1, "Una pregunta hace un solo corte recto. Es demasiado simple."],
+        [4, "Unas pocas preguntas bastan para encontrar la forma principal de las lunas."],
+        [8, "Aparecen zonas nuevas y estrechas alrededor de unos pocos puntos. La exactitud de prueba casi no cambia."],
+        [12, "El árbol se aprende de memoria casi todos sus puntos de entrenamiento, pero no es mejor con puntos nuevos."],
+      ],
+      boosting: [
+        [3, "Solo unos pocos árboles pequeños. La curva es casi plana."],
+        [20, "Cada ronda acerca la curva a la onda."],
+        [60, "Adecuado. El error de prueba está cerca de su valor más bajo."],
+        [200, "A la curva le salen pequeños escalones que vienen del ruido, y el error de prueba empieza a subir."],
+        [500, "Sobreajusta. El error de entrenamiento es muy bajo, y el de prueba sigue subiendo."],
+      ],
+      kmeans: [
+        [1, "El comienzo. Los cuatro centros están a la izquierda, así que los grupos no tienen sentido."],
+        [5, "Los centros viajan hacia la derecha, cada uno al medio de sus puntos."],
+        [6, "Los centros están casi en su sitio final, y pocos puntos cambian de grupo."],
+        [8, "Ningún punto cambia ya de grupo, así que el modelo ha terminado."],
+      ],
+      dbscan: [
+        [0.05, "El círculo es tan pequeño que ningún punto tiene bastantes vecinos. Todo es ruido."],
+        [0.11, "Demasiado pequeño. Las lunas se rompen en muchos trozos."],
+        [0.19, "Encuentra las dos lunas, y los puntos solitarios son ruido."],
+        [0.35, "Demasiado grande. El círculo cruza el espacio entre las lunas, y se convierten en un solo grupo."],
+      ],
+    },
+  },
+};

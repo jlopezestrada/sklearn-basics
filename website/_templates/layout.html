@@ -1,0 +1,9 @@
+{%- extends "!layout.html" %}
+{# Tells search engines that this page exists in two languages. #}
+{%- block extrahead %}
+{{ super() }}
+{%- if pagename in other_pages %}
+<link rel="alternate" hreflang="en" href="{{ website }}{{ pagename }}.html">
+<link rel="alternate" hreflang="es" href="{{ website }}es/{{ pagename }}.html">
+{%- endif %}
+{%- endblock %}

@@ -58,8 +58,26 @@ table.dataframe td {
 }
 
 /* And on a tablet, only the logo. */
-@media (min-width: 960px) and (max-width: 1080px) {
+@media (min-width: 960px) and (max-width: 1199.98px) {
   .navbar-brand p {
+    display: none;
+  }
+}
+
+/* The smallest screen with a menu has no space for the link to GitHub either. */
+@media (min-width: 960px) and (max-width: 1000px) {
+  .navbar-header-items__end .navbar-icon-links {
+    display: none;
+  }
+}
+
+/* The link to the other language: in the menu, and above the text on a phone. */
+.header-article__inner .language-switch {
+  padding: 0;
+  color: var(--pst-color-link);
+}
+@media (min-width: 960px) {
+  .header-article__inner .header-article-items__end {
     display: none;
   }
 }

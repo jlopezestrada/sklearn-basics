@@ -98,5 +98,6 @@ A model looks at only two measurements of each tumour and gives a probability. W
 
 ```{raw} html
 <script src="_static/sliders-data.js"></script>
+<script src="_static/sliders-text.js"></script>
 <script src="_static/sliders.js"></script>
 ```

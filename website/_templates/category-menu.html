@@ -1,0 +1,3 @@
+{# The side menu of the theme, whose title has a mistake in Spanish. #}
+{%- set menu %}{% include "sidebar-nav-bs.html" %}{% endset %}
+{{- menu | replace("Navegación del sección", "En esta categoría") }}

@@ -1,17 +1,24 @@
 {# Links under the table of contents of each example. #}
+{%- if language == "es" %}
+{%- set text = {"slider": "Mueve el deslizador", "github": "Ábrelo en GitHub", "colab": "Ejecútalo en Google Colab", "run": "Ejecútalo en tu ordenador"} %}
+{%- set folder, start = "es/", "/blob/main/es/README.md#para-empezar" %}
+{%- else %}
+{%- set text = {"slider": "Move the slider", "github": "Open on GitHub", "colab": "Run it in Google Colab", "run": "Run it yourself"} %}
+{%- set folder, start = "", "#quick-start" %}
+{%- endif %}
 {%- if not pagename.endswith(("/index", "/QUIZ")) %}
 {%- if pagename in sliders %}
 <div class="tocsection">
-  <a href="{{ pathto("sliders") }}#{{ sliders[pagename] }}"><i class="fa-solid fa-sliders"></i>Move the slider</a>
+  <a href="{{ pathto("sliders") }}#{{ sliders[pagename] }}"><i class="fa-solid fa-sliders"></i>{{ text.slider }}</a>
 </div>
 {%- endif %}
 <div class="tocsection">
-  <a href="{{ repository }}/blob/main/{{ pagename }}.ipynb"><i class="fa-brands fa-github"></i>Open on GitHub</a>
+  <a href="{{ repository }}/blob/main/{{ folder }}{{ pagename }}.ipynb"><i class="fa-brands fa-github"></i>{{ text.github }}</a>
 </div>
 <div class="tocsection">
-  <a href="{{ pathto("COLAB") }}"><i class="fa-solid fa-cloud"></i>Run it in Google Colab</a>
+  <a href="{{ pathto("COLAB") }}"><i class="fa-solid fa-cloud"></i>{{ text.colab }}</a>
 </div>
 <div class="tocsection">
-  <a href="{{ repository }}#quick-start"><i class="fa-solid fa-play"></i>Run it yourself</a>
+  <a href="{{ repository }}{{ start }}"><i class="fa-solid fa-play"></i>{{ text.run }}</a>
 </div>
 {%- endif %}

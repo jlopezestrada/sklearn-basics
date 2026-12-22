@@ -3,17 +3,25 @@
 import re
 from pathlib import Path
 
+# build.py runs these settings once for each language, and says which one with a tag.
+SPANISH = tags.has("es")  # noqa: F821
+language, other_language = ("es", "en") if SPANISH else ("en", "es")
+SOURCE = Path(__file__).parent / "_build" / "source"
+
 # Which example has a slider: the page of the example, and its place in the page of sliders.
 SLIDERS = re.compile(
-    r'id="(?P<place>demo-\w+)".*?\[Read the example\]\((?P<example>[\w/]+)\.ipynb\)',
-    re.DOTALL,
+    r'id="(?P<place>demo-\w+)".*?\((?P<example>\w+/\w+)\.ipynb\)', re.DOTALL
 )
-sliders_page = (Path(__file__).parent / "sliders.md").read_text(encoding="utf-8")
+sliders_page = (SOURCE / language / "sliders.md").read_text(encoding="utf-8")
+other_pages = [
+    path.relative_to(SOURCE / other_language).with_suffix("").as_posix()
+    for path in (SOURCE / other_language).rglob("*")
+    if path.suffix in {".md", ".ipynb"}
+]
 
-project = "scikit-learn basics"
+project = "scikit-learn básico" if SPANISH else "scikit-learn basics"
 author = "José Ángel López"
 copyright = f"2024-%Y, {author}"
-language = "en"
 
 extensions = [
     "myst_nb",
@@ -38,19 +46,25 @@ templates_path = ["_templates"]
 html_static_path = ["_static"]
 html_css_files = ["style.css"]
 html_theme = "pydata_sphinx_theme"
-html_title = "scikit-learn basics"
+html_title = project
 html_favicon = "_static/logo.svg"
-html_baseurl = "https://jlopezestrada.github.io/sklearn-basics/"
+WEBSITE = "https://jlopezestrada.github.io/sklearn-basics/"
+html_baseurl = WEBSITE + "es/" if SPANISH else WEBSITE
 html_copy_source = False
 html_context = {
     "repository": "https://github.com/jlopezestrada/sklearn-basics",
     "sliders": {m["example"]: m["place"] for m in SLIDERS.finditer(sliders_page)},
+    "website": WEBSITE,
+    "other_pages": other_pages,
 }
 PAGES = ["LEARNING_PATH", "WHICH_MODEL", "COLAB", "sliders"]  # without a side menu
-html_sidebars = {page: [] for page in ["index", *PAGES]}
+html_sidebars = {
+    "**": ["sidebar-collapse", "category-menu"],
+    **{page: [] for page in ["index", "search", "genindex", *PAGES]},
+}
 html_theme_options = {
     "logo": {
-        "text": "scikit-learn basics",
+        "text": project,
         "image_light": "_static/logo.svg",
         "image_dark": "_static/logo.svg",
     },
@@ -62,6 +76,9 @@ html_theme_options = {
         }
     ],
     "navbar_align": "left",
+    "navbar_end": ["language-switch", "theme-switcher", "navbar-icon-links"],
+    "header_dropdown_text": "Más" if SPANISH else "More",
+    "article_header_end": ["language-switch"],
     "secondary_sidebar_items": {
         "index": [],
         **{page: ["page-toc"] for page in PAGES},
