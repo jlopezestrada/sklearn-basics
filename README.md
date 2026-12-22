@@ -31,6 +31,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | <a href="model_evaluation/06_hyperparameter_search.ipynb"><img src="images/06_hyperparameter_search.png" width="320" alt="A map of accuracies for two settings, with a large dark area of good values and the best one marked"></a> | **[Hyperparameter search](model_evaluation/06_hyperparameter_search.ipynb)**<br>Find the best settings automatically, on a map, and measure the result without fooling yourself. |
 | <a href="model_evaluation/07_probability_calibration.ipynb"><img src="images/07_probability_calibration.png" width="320" alt="Predicted probability against reality for three models: one on the line, one too sure and one too shy"></a> | **[Probability calibration](model_evaluation/07_probability_calibration.ipynb)**<br>When a model says 70%, does it happen 70% of the time? How to check it, and how to correct it. |
 | <a href="model_evaluation/08_explaining_a_model.ipynb"><img src="images/08_explaining_a_model.png" width="320" alt="Three charts of how the prediction rises with triglycerides, body mass index and blood pressure, one thin line per patient"></a> | **[Explaining a model](model_evaluation/08_explaining_a_model.ipynb)**<br>Which features does the model use, and how? And why the answer is about the model, not the world. |
+| <a href="unsupervised_learning/01_k_means.ipynb"><img src="images/01_k_means.png" width="320" alt="Four centres leave one corner and travel until each one is in the middle of a group"></a> | **[K-means](unsupervised_learning/01_k_means.ipynb)**<br>Watch the centres move until they find the groups, and learn how many groups to ask for. |
 
 ## Quick start
 
@@ -67,6 +68,7 @@ This category includes algorithms where the model is trained on a labeled datase
 
 ### 2. Unsupervised Learning
 Unsupervised learning algorithms are used when the training data is not labeled, and the system tries to learn the patterns and the structure from the data without any explicit instructions. Directory: `unsupervised_learning/`
+- [K-means](unsupervised_learning/01_k_means.ipynb)
 
 ### 3. Semi-Supervised Learning
 Semi-supervised learning falls between supervised learning and unsupervised learning. In semi-supervised learning, the algorithm is trained on a small amount of labeled data supplemented by a large amount of unlabeled data. Directory: `semisupervised_learning/`
