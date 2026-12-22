@@ -110,36 +110,9 @@ Training a model is only half of the work. This category covers how to measure w
 - [Probability calibration](model_evaluation/07_probability_calibration.ipynb)
 - [Explaining a model](model_evaluation/08_explaining_a_model.ipynb)
 
-## How each notebook is organised
+## Contributing
 
-[Linear regression on synthetic data](supervised_learning/01_linear_regression_basic_example.ipynb) is the model for new notebooks:
-
-1. The idea in a few sentences, and what you will see
-2. The data
-3. The model
-4. The result, in one main picture
-5. How good it is
-6. What happens when you change the main setting
-7. Exercises to try yourself, with their answers in the folder `solutions/` of each category
-
-New charts use the shared style in `style.mplstyle`. Before opening a pull request, install the development tools with `pip install -r requirements-dev.txt` and run `ruff check .` and `ruff format .`. Then run your notebook from top to bottom, for example with `jupyter nbconvert --to notebook --execute --inplace path/to/notebook.ipynb`.
-
-The workflow in `.github/workflows/notebooks.yml` checks the format and runs every notebook on Python 3.12 and 3.14. It does not start by itself. To start it, open the **Actions** tab, choose **Notebooks** and press **Run workflow**.
-
-## Website
-
-The website is at <https://jlopezestrada.github.io/sklearn-basics/>. The folder `website/` turns the notebooks, the READMEs and the gallery into a website with a search box. It shows the charts saved in the notebooks, so it does not run anything. To see it on your computer, with Python 3.13 or newer:
-
-```bash
-pip install -r website/requirements.txt
-python website/build.py
-```
-
-Then open `website/_build/html/index.html`. To add an example to the website, add it to the gallery of this README and write its solutions. The build stops if one of them is missing, or if a link between two pages is broken.
-
-The page with sliders cannot train models, so `python website/sliders.py` trains them before and saves the results in `website/_static/sliders-data.js`. Run it again only if you change a slider.
-
-To publish the changes, open the **Actions** tab, choose **Website** and press **Run workflow**. Like the other workflow, it does not start by itself.
+Did you find a mistake, or do you have an idea for an example? Read [how to contribute](CONTRIBUTING.md). It also explains how each notebook is organised and how the website works.
 
 # License
 ![GitHub](https://img.shields.io/github/license/jlopezestrada/sklearn-basics)
