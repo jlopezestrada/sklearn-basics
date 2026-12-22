@@ -20,6 +20,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | <a href="supervised_learning/07_decision_trees.ipynb"><img src="images/07_decision_trees.png" width="320" alt="A small decision tree beside the three coloured regions it creates"></a> | **[Decision trees](supervised_learning/07_decision_trees.ipynb)**<br>Two questions are enough to tell three species apart. See the tree and the regions it cuts. |
 | <a href="supervised_learning/08_random_forests.ipynb"><img src="images/08_random_forests.png" width="320" alt="The same points with 1, 5 and 100 trees: hard thin boxes turn into a soft border"></a> | **[Random forests](supervised_learning/08_random_forests.ipynb)**<br>Many different trees vote. The border gets smoother and the model knows when it is not sure. |
 | <a href="supervised_learning/09_gradient_boosting.ipynb"><img src="images/09_gradient_boosting.png" width="320" alt="The prediction after 1, 10 and 50 rounds, with the remaining errors below, which shrink to noise"></a> | **[Gradient boosting](supervised_learning/09_gradient_boosting.ipynb)**<br>Each tree corrects the errors of the ones before. Watch the errors disappear, and learn when to stop. |
+| <a href="supervised_learning/10_naive_bayes.ipynb"><img src="images/10_naive_bayes.png" width="320" alt="A bell curve for each species over its flowers, and oval rings around each group on a map"></a> | **[Naive Bayes](supervised_learning/10_naive_bayes.ipynb)**<br>What does a typical flower of each species look like? A very fast model, and the kind of problem it cannot solve. |
 
 ## Quick start
 
@@ -50,6 +51,7 @@ This category includes algorithms where the model is trained on a labeled datase
 - [Decision trees](supervised_learning/07_decision_trees.ipynb)
 - [Random forests](supervised_learning/08_random_forests.ipynb)
 - [Gradient boosting](supervised_learning/09_gradient_boosting.ipynb)
+- [Naive Bayes](supervised_learning/10_naive_bayes.ipynb)
 
 ### 2. Unsupervised Learning
 Unsupervised learning algorithms are used when the training data is not labeled, and the system tries to learn the patterns and the structure from the data without any explicit instructions. Directory: `unsupervised_learning/`
