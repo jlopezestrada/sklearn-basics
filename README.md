@@ -28,6 +28,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | <a href="model_evaluation/03_learning_validation_curves.ipynb"><img src="images/03_learning_validation_curves.png" width="320" alt="Three learning curves: two lines that meet low, two lines far apart, and two lines that meet high"></a> | **[Learning and validation curves](model_evaluation/03_learning_validation_curves.ipynb)**<br>More data or another model? Two charts that tell you what to do next. |
 | <a href="model_evaluation/04_feature_scaling.ipynb"><img src="images/04_feature_scaling.png" width="320" alt="The same wines before scaling, squeezed into a vertical line, and after scaling, in three groups"></a> | **[Feature scaling](model_evaluation/04_feature_scaling.ipynb)**<br>What your model really sees when one column has big numbers and another has small ones. |
 | <a href="model_evaluation/05_pipelines_mixed_columns.ipynb"><img src="images/05_pipelines_mixed_columns.png" width="320" alt="A pipeline drawn as boxes: numbers and categories follow different paths and meet in the model"></a> | **[Pipelines with mixed columns](model_evaluation/05_pipelines_mixed_columns.ipynb)**<br>Numbers, words and missing values in one object, and a trap that finds patterns in pure noise. |
+| <a href="model_evaluation/06_hyperparameter_search.ipynb"><img src="images/06_hyperparameter_search.png" width="320" alt="A map of accuracies for two settings, with a large dark area of good values and the best one marked"></a> | **[Hyperparameter search](model_evaluation/06_hyperparameter_search.ipynb)**<br>Find the best settings automatically, on a map, and measure the result without fooling yourself. |
 
 ## Quick start
 
@@ -75,6 +76,7 @@ Training a model is only half of the work. This category covers how to measure w
 - [Learning and validation curves](model_evaluation/03_learning_validation_curves.ipynb)
 - [Feature scaling](model_evaluation/04_feature_scaling.ipynb)
 - [Pipelines with mixed columns](model_evaluation/05_pipelines_mixed_columns.ipynb)
+- [Hyperparameter search](model_evaluation/06_hyperparameter_search.ipynb)
 
 ## How each notebook is organised
 
