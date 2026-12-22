@@ -30,6 +30,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | <a href="model_evaluation/05_pipelines_mixed_columns.ipynb"><img src="images/05_pipelines_mixed_columns.png" width="320" alt="A pipeline drawn as boxes: numbers and categories follow different paths and meet in the model"></a> | **[Pipelines with mixed columns](model_evaluation/05_pipelines_mixed_columns.ipynb)**<br>Numbers, words and missing values in one object, and a trap that finds patterns in pure noise. |
 | <a href="model_evaluation/06_hyperparameter_search.ipynb"><img src="images/06_hyperparameter_search.png" width="320" alt="A map of accuracies for two settings, with a large dark area of good values and the best one marked"></a> | **[Hyperparameter search](model_evaluation/06_hyperparameter_search.ipynb)**<br>Find the best settings automatically, on a map, and measure the result without fooling yourself. |
 | <a href="model_evaluation/07_probability_calibration.ipynb"><img src="images/07_probability_calibration.png" width="320" alt="Predicted probability against reality for three models: one on the line, one too sure and one too shy"></a> | **[Probability calibration](model_evaluation/07_probability_calibration.ipynb)**<br>When a model says 70%, does it happen 70% of the time? How to check it, and how to correct it. |
+| <a href="model_evaluation/08_explaining_a_model.ipynb"><img src="images/08_explaining_a_model.png" width="320" alt="Three charts of how the prediction rises with triglycerides, body mass index and blood pressure, one thin line per patient"></a> | **[Explaining a model](model_evaluation/08_explaining_a_model.ipynb)**<br>Which features does the model use, and how? And why the answer is about the model, not the world. |
 
 ## Quick start
 
@@ -71,7 +72,7 @@ Unsupervised learning algorithms are used when the training data is not labeled,
 Semi-supervised learning falls between supervised learning and unsupervised learning. In semi-supervised learning, the algorithm is trained on a small amount of labeled data supplemented by a large amount of unlabeled data. Directory: `semisupervised_learning/`
 
 ### 4. Model Evaluation and Pipelines
-Training a model is only half of the work. This category covers how to measure whether a model is good, how to compare and tune models fairly, and how to chain the preparation of the data and the model into a single pipeline. Directory: `model_evaluation/`
+Training a model is only half of the work. This category covers how to measure whether a model is good, how to compare and tune models fairly, and how to chain the preparation of the data and the model into a single pipeline. Start with the [introduction to model evaluation](model_evaluation/README.md). Directory: `model_evaluation/`
 - [Cross-validation](model_evaluation/01_cross_validation.ipynb)
 - [Classification metrics](model_evaluation/02_classification_metrics.ipynb)
 - [Learning and validation curves](model_evaluation/03_learning_validation_curves.ipynb)
@@ -79,6 +80,7 @@ Training a model is only half of the work. This category covers how to measure w
 - [Pipelines with mixed columns](model_evaluation/05_pipelines_mixed_columns.ipynb)
 - [Hyperparameter search](model_evaluation/06_hyperparameter_search.ipynb)
 - [Probability calibration](model_evaluation/07_probability_calibration.ipynb)
+- [Explaining a model](model_evaluation/08_explaining_a_model.ipynb)
 
 ## How each notebook is organised
 
