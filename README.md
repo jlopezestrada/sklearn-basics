@@ -12,6 +12,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | --- | --- |
 | <a href="supervised_learning/01_linear_regression_basic_example.ipynb"><img src="images/01_linear_regression.png" width="320" alt="Noisy points with the target line and the learned line almost on top of each other"></a> | **[Linear regression on synthetic data](supervised_learning/01_linear_regression_basic_example.ipynb)**<br>The data comes from a known line, so you can check how close the model gets to it. |
 | <a href="supervised_learning/01_linear_regression_ch_example.ipynb"><img src="images/01_linear_regression_california_housing.png" width="320" alt="Map of California where the most expensive districts follow the coast"></a> | **[Linear regression on California housing prices](supervised_learning/01_linear_regression_ch_example.ipynb)**<br>Real data with real problems: where the model fails, and which features matter. |
+| <a href="supervised_learning/02_polynomial_regression.ipynb"><img src="images/02_polynomial_regression.png" width="320" alt="Three curves fitted to the same points: a straight line, a smooth wave and a wild curve"></a> | **[Polynomial regression and overfitting](supervised_learning/02_polynomial_regression.ipynb)**<br>The same data fitted by a model that is too simple, one that is about right and one that is too flexible. |
 
 ## Quick start
 
@@ -34,6 +35,7 @@ Then open any notebook in the category folders and run it from top to bottom.
 This category includes algorithms where the model is trained on a labeled dataset, which means that each training sample is paired with the output it should predict. Examples include regression and classification algorithms. Directory: `supervised_learning/`
 - [Linear regression on synthetic data](supervised_learning/01_linear_regression_basic_example.ipynb)
 - [Linear regression on California housing prices](supervised_learning/01_linear_regression_ch_example.ipynb) (downloads the data the first time)
+- [Polynomial regression and overfitting](supervised_learning/02_polynomial_regression.ipynb)
 
 ### 2. Unsupervised Learning
 Unsupervised learning algorithms are used when the training data is not labeled, and the system tries to learn the patterns and the structure from the data without any explicit instructions. Directory: `unsupervised_learning/`
