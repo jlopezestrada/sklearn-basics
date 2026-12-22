@@ -40,6 +40,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | <a href="unsupervised_learning/07_anomaly_detection.ipynb"><img src="images/07_anomaly_detection.png" width="320" alt="Two maps of strangeness: one method ignores the points near a dense group, the other draws a tight ring around it"></a> | **[Anomaly detection](unsupervised_learning/07_anomaly_detection.ipynb)**<br>Find the points that look like no other, with two methods that do not always agree. |
 | <a href="unsupervised_learning/08_colour_compression.ipynb"><img src="images/08_colour_compression.png" width="320" alt="The same photo of a flower with all its colours and with 4, 16 and 64"></a> | **[Image colour compression](unsupervised_learning/08_colour_compression.ipynb)**<br>A photo painted again with only a few colours, chosen by K-means. Photo by vultilion, CC BY 2.0. |
 | <a href="semisupervised_learning/01_label_spreading.ipynb"><img src="images/01_label_spreading.png" width="320" alt="Two known labels travel around two circles, step by step, until every point has one"></a> | **[Label spreading](semisupervised_learning/01_label_spreading.ipynb)**<br>Two known labels are enough for 300 points, because each one passes to its neighbours. |
+| <a href="semisupervised_learning/02_learning_from_few_labels.ipynb"><img src="images/02_learning_from_few_labels.png" width="320" alt="A map of handwritten digits, first with 20 labels and then with a colour for every image"></a> | **[Learning from few labels](semisupervised_learning/02_learning_from_few_labels.ipynb)**<br>Recognise handwritten digits when somebody has labelled only 20 images. |
 
 ## Quick start
 
@@ -86,8 +87,9 @@ Unsupervised learning algorithms are used when the training data is not labeled,
 - [Image colour compression](unsupervised_learning/08_colour_compression.ipynb)
 
 ### 3. Semi-Supervised Learning
-Semi-supervised learning falls between supervised learning and unsupervised learning. In semi-supervised learning, the algorithm is trained on a small amount of labeled data supplemented by a large amount of unlabeled data. Directory: `semisupervised_learning/`
+Semi-supervised learning falls between supervised learning and unsupervised learning. In semi-supervised learning, the algorithm is trained on a small amount of labeled data supplemented by a large amount of unlabeled data. Start with the [introduction to semi-supervised learning](semisupervised_learning/README.md). Directory: `semisupervised_learning/`
 - [Label spreading](semisupervised_learning/01_label_spreading.ipynb)
+- [Learning from few labels](semisupervised_learning/02_learning_from_few_labels.ipynb)
 
 ### 4. Model Evaluation and Pipelines
 Training a model is only half of the work. This category covers how to measure whether a model is good, how to compare and tune models fairly, and how to chain the preparation of the data and the model into a single pipeline. Start with the [introduction to model evaluation](model_evaluation/README.md). Directory: `model_evaluation/`
