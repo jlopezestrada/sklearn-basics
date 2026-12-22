@@ -52,6 +52,7 @@ html_theme_options = {
         "index": [],
         "WHICH_MODEL": ["page-toc"],
         "*/*": ["page-toc", "notebook-links"],
+        "*/solutions/*": ["page-toc", "notebook-links"],
     },
     "footer_start": ["copyright"],
     "footer_end": [],

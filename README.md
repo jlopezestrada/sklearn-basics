@@ -61,6 +61,8 @@ jupyter lab
 
 Then open any notebook in the category folders and run it from top to bottom.
 
+Each notebook ends with three exercises and a link to the answers.
+
 ## Categories
 
 ### 1. Supervised Learning
@@ -116,7 +118,7 @@ Training a model is only half of the work. This category covers how to measure w
 4. The result, in one main picture
 5. How good it is
 6. What happens when you change the main setting
-7. Exercises to try yourself
+7. Exercises to try yourself, with their answers in the folder `solutions/` of each category
 
 New charts use the shared style in `style.mplstyle`. Before opening a pull request, install the development tools with `pip install -r requirements-dev.txt` and run `ruff check .` and `ruff format .`. Then run your notebook from top to bottom, for example with `jupyter nbconvert --to notebook --execute --inplace path/to/notebook.ipynb`.
 
@@ -131,7 +133,7 @@ pip install -r website/requirements.txt
 python website/build.py
 ```
 
-Then open `website/_build/html/index.html`. To add an example to the website, add it to the gallery of this README. The build stops if a notebook is missing there, or if a link between two pages is broken.
+Then open `website/_build/html/index.html`. To add an example to the website, add it to the gallery of this README and write its solutions. The build stops if one of them is missing, or if a link between two pages is broken.
 
 To publish the changes, open the **Actions** tab, choose **Website** and press **Run workflow**. Like the other workflow, it does not start by itself.
 

@@ -7,6 +7,7 @@ The result is in website/_build/html. Nothing is executed: the pages show the ch
 are saved in the notebooks.
 """
 
+import json
 import re
 import shutil
 import subprocess
@@ -27,6 +28,16 @@ CATEGORIES = {
 }
 GUIDE = "WHICH_MODEL"
 
+# The page with the list of solutions of each category.
+SOLUTIONS = """# Solutions
+
+Each example ends with three exercises. Here are the answers, with the code and its results.
+
+```{toctree}
+:maxdepth: 1
+
+"""
+
 # One row of the gallery in the main README.
 GALLERY_ROW = re.compile(
     r'^\| <a href="(?P<path>[^"]+)\.ipynb"><img src="(?P<image>[^"]+)"[^>]* alt="(?P<alt>[^"]*)"></a>'
@@ -41,18 +52,40 @@ def copy_page(origin, target):
     target.write_text(text.replace("README.md)", "index.md)"), encoding="utf-8")
 
 
+def read_title(notebook):
+    """Return the title of a notebook, which is the first line of its first cell."""
+    cells = json.loads(notebook.read_text(encoding="utf-8"))["cells"]
+    return cells[0]["source"][0].removeprefix("# ").strip()
+
+
+def copy_notebooks(origin, target):
+    """Copy the notebooks of a folder and return their names."""
+    target.mkdir()
+    notebooks = sorted(origin.glob("*.ipynb"))
+    for notebook in notebooks:
+        copy_page(notebook, target / notebook.name)
+    return [notebook.stem for notebook in notebooks]
+
+
 def copy_category(folder):
     """Copy a category and add the list of its notebooks, which makes the side menu."""
     target = SOURCE / folder
-    target.mkdir()
-    notebooks = sorted((REPO / folder).glob("*.ipynb"))
-    for notebook in notebooks:
-        copy_page(notebook, target / notebook.name)
+    names = copy_notebooks(REPO / folder, target)
+    solutions = copy_notebooks(REPO / folder / "solutions", target / "solutions")
+    if solutions != names:
+        different = sorted(set(solutions) ^ set(names))
+        sys.exit(f"In {folder}, these examples and solutions do not match: {different}")
+
+    titles = [read_title(REPO / folder / f"{name}.ipynb") for name in names]
+    links = [f"{title} <{name}>\n" for title, name in zip(titles, names, strict=True)]
+    (target / "solutions" / "index.md").write_text(
+        SOLUTIONS + "".join(links) + "```\n", encoding="utf-8"
+    )
     copy_page(REPO / folder / "README.md", target / "index.md")
+    menu = "\n".join([*names, "solutions/index"])
     with open(target / "index.md", "a", encoding="utf-8") as index:
-        names = "\n".join(notebook.stem for notebook in notebooks)
-        index.write(f"\n```{{toctree}}\n:hidden:\n\n{names}\n```\n")
-    return [f"{folder}/{notebook.stem}" for notebook in notebooks]
+        index.write(f"\n```{{toctree}}\n:hidden:\n\n{menu}\n```\n")
+    return [f"{folder}/{name}" for name in names]
 
 
 def write_home(notebooks):
