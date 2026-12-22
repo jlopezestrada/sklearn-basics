@@ -18,8 +18,12 @@ Every example answers one question. Follow them in order, or go to the one you h
 | Which settings are the best? | [Hyperparameter search](06_hyperparameter_search.ipynb) | `GridSearchCV`, `RandomizedSearchCV` |
 | When the model says 70%, is it true? | [Probability calibration](07_probability_calibration.ipynb) | `CalibratedClassifierCV` |
 | Why does the model say that? | [Explaining a model](08_explaining_a_model.ipynb) | `permutation_importance`, `PartialDependenceDisplay` |
+| What if the cases that I look for are very rare? | [Very uneven classes](09_uneven_classes.ipynb) | `class_weight`, `average_precision_score` |
+| Which columns should I keep? | [Choosing features](10_choosing_features.ipynb) | `SelectKBest`, `SelectFromModel` |
 
 ## A complete recipe
+
+To see these steps with a realistic problem, open the [complete project](../complete_project/01_customer_churn.ipynb).
 
 1. **Keep a test set aside** and do not touch it until the end.
 2. **Build a pipeline** with the preparation and the model.
@@ -50,7 +54,11 @@ print(search.score(X_test, y_test))
 
 - **Testing with the training data.** A model that remembers everything looks perfect. See the full tree in [Learning and validation curves](03_learning_validation_curves.ipynb).
 - **Data leakage.** If you scale, fill gaps or choose features before splitting the data, the test is not new any more. With pure noise, this mistake gives 85% accuracy in [Pipelines with mixed columns](05_pipelines_mixed_columns.ipynb).
-- **Looking only at the accuracy.** When one class is rare, a useless model can have 99% accuracy. See [Classification metrics](02_classification_metrics.ipynb).
+- **Looking only at the accuracy.** When one class is rare, a useless model can have 99% accuracy. See [Very uneven classes](09_uneven_classes.ipynb).
+
+## Check what you know
+
+Answer the [quiz of this category](QUIZ.md).
 
 ## Read more
 

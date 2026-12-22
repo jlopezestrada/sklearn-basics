@@ -35,7 +35,7 @@ Some rules keep the notebooks similar:
 - **One idea in each notebook.** If you need a second idea, write a second notebook.
 - **Pictures first.** Use the shared style, `plt.style.use("../style.mplstyle")`. Do not use only colour to tell groups apart.
 - **The same result every time.** Give a `random_state` to everything random.
-- **Data that everybody can get.** Use the datasets of scikit-learn, or create the data.
+- **Data that everybody can get.** Use the datasets of scikit-learn, create the data, or add a small file to [`data/`](data/README.md) with its source and its licence.
 - **Text and results agree.** If the text says a number, the reader can find it in a result or in a chart.
 
 ## Add an example
@@ -44,7 +44,7 @@ Some rules keep the notebooks similar:
 - [ ] Its answers in `solutions/`, in a notebook with the same name
 - [ ] Its main chart in `images/`
 - [ ] A row in the gallery and a line in the list of categories of the [README](README.md)
-- [ ] A line in the README of its category
+- [ ] A line in the README of its category, and its place in the [learning path](LEARNING_PATH.md)
 - [ ] If it is a new model, a place for it in [Which model should I use?](WHICH_MODEL.md)
 
 ## Before you open a pull request

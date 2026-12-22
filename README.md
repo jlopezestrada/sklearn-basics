@@ -8,7 +8,9 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 
 **[Read it as a website](https://jlopezestrada.github.io/sklearn-basics/)**, with a page for each example, a search box and [sliders to play with the models](https://jlopezestrada.github.io/sklearn-basics/sliders.html).
 
-**Not sure where to start?** Answer two questions in [Which model should I use?](WHICH_MODEL.md)
+**New to machine learning?** Follow the [learning path](LEARNING_PATH.md), with a short quiz for each category.
+
+**Do you already have a problem to solve?** Answer two questions in [Which model should I use?](WHICH_MODEL.md)
 
 ## Gallery
 
@@ -27,6 +29,8 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | <a href="supervised_learning/10_naive_bayes.ipynb"><img src="images/10_naive_bayes.png" width="320" alt="A bell curve for each species over its flowers, and oval rings around each group on a map"></a> | **[Naive Bayes](supervised_learning/10_naive_bayes.ipynb)**<br>What does a typical flower of each species look like? A very fast model, and the kind of problem it cannot solve. |
 | <a href="supervised_learning/11_neural_networks.ipynb"><img src="images/11_neural_networks.png" width="320" alt="The two moons separated with 1, 4 and 50 neurons: a straight border, a zigzag and a detailed shape"></a> | **[Neural networks](supervised_learning/11_neural_networks.ipynb)**<br>Every neuron adds a fold to the border. See how a network learns, and what its neurons look at. |
 | <a href="supervised_learning/12_classifier_comparison.ipynb"><img src="images/12_classifier_comparison.png" width="320" alt="Eight classifiers on three problems, each one drawing a different border between the same points"></a> | **[Which classifier should I use?](supervised_learning/12_classifier_comparison.ipynb)**<br>Eight models side by side on the same data, and a short guide to choose one. |
+| <a href="supervised_learning/13_classifying_text.ipynb"><img src="images/13_classifying_text.png" width="320" alt="Four topics with the ten words that the model learned for each one, such as engine, hockey, doctor and orbit"></a> | **[Classifying text](supervised_learning/13_classifying_text.ipynb)**<br>From words to numbers: a model that reads messages and says what they are about, and how it can cheat. |
+| <a href="supervised_learning/14_predicting_over_time.ipynb"><img src="images/14_predicting_over_time.png" width="320" alt="Real and predicted bicycle rentals for six months, with a fall to zero on the day of a hurricane"></a> | **[Predicting over time](supervised_learning/14_predicting_over_time.ipynb)**<br>How many bicycles will people rent tomorrow? Why the past must predict the future, and never the other way round. |
 | <a href="model_evaluation/01_cross_validation.ipynb"><img src="images/01_cross_validation.png" width="320" alt="Five rounds of cross-validation, each one with a different fold as the test, and the score of each round"></a> | **[Cross-validation](model_evaluation/01_cross_validation.ipynb)**<br>One test depends on luck. See how five tests give a score that you can trust. |
 | <a href="model_evaluation/02_classification_metrics.ipynb"><img src="images/02_classification_metrics.png" width="320" alt="Three confusion matrices of the same model: a low threshold finds more tumours, a high one gives fewer false alarms"></a> | **[Classification metrics](model_evaluation/02_classification_metrics.ipynb)**<br>Accuracy is not enough. Two kinds of mistakes, and one threshold that exchanges them. |
 | <a href="model_evaluation/03_learning_validation_curves.ipynb"><img src="images/03_learning_validation_curves.png" width="320" alt="Three learning curves: two lines that meet low, two lines far apart, and two lines that meet high"></a> | **[Learning and validation curves](model_evaluation/03_learning_validation_curves.ipynb)**<br>More data or another model? Two charts that tell you what to do next. |
@@ -35,6 +39,8 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | <a href="model_evaluation/06_hyperparameter_search.ipynb"><img src="images/06_hyperparameter_search.png" width="320" alt="A map of accuracies for two settings, with a large dark area of good values and the best one marked"></a> | **[Hyperparameter search](model_evaluation/06_hyperparameter_search.ipynb)**<br>Find the best settings automatically, on a map, and measure the result without fooling yourself. |
 | <a href="model_evaluation/07_probability_calibration.ipynb"><img src="images/07_probability_calibration.png" width="320" alt="Predicted probability against reality for three models: one on the line, one too sure and one too shy"></a> | **[Probability calibration](model_evaluation/07_probability_calibration.ipynb)**<br>When a model says 70%, does it happen 70% of the time? How to check it, and how to correct it. |
 | <a href="model_evaluation/08_explaining_a_model.ipynb"><img src="images/08_explaining_a_model.png" width="320" alt="Three charts of how the prediction rises with triglycerides, body mass index and blood pressure, one thin line per patient"></a> | **[Explaining a model](model_evaluation/08_explaining_a_model.ipynb)**<br>Which features does the model use, and how? And why the answer is about the model, not the world. |
+| <a href="model_evaluation/09_uneven_classes.ipynb"><img src="images/09_uneven_classes.png" width="320" alt="Thousands of normal payments and a few frauds, with the borders of a plain model and of a balanced one"></a> | **[Very uneven classes](model_evaluation/09_uneven_classes.ipynb)**<br>One payment in a hundred is a fraud. Why 99% accuracy can be useless, and how to catch the rare cases. |
+| <a href="model_evaluation/10_choosing_features.ipynb"><img src="images/10_choosing_features.png" width="320" alt="The scores of 53 columns, where only the 13 real ones stand out, and the accuracy falling when the others are added"></a> | **[Choosing features](model_evaluation/10_choosing_features.ipynb)**<br>Forty useless columns confuse a model. Find the good ones, and see when the simple method fails. |
 | <a href="unsupervised_learning/01_k_means.ipynb"><img src="images/01_k_means.png" width="320" alt="Four centres leave one corner and travel until each one is in the middle of a group"></a> | **[K-means](unsupervised_learning/01_k_means.ipynb)**<br>Watch the centres move until they find the groups, and learn how many groups to ask for. |
 | <a href="unsupervised_learning/02_hierarchical_clustering.ipynb"><img src="images/02_hierarchical_clustering.png" width="320" alt="The family tree of 150 flowers, cut into three branches, beside the three groups on a map"></a> | **[Hierarchical clustering](unsupervised_learning/02_hierarchical_clustering.ipynb)**<br>A family tree of the data. Cut it where you want to get more or fewer groups. |
 | <a href="unsupervised_learning/03_dbscan_hdbscan.ipynb"><img src="images/03_dbscan_hdbscan.png" width="320" alt="K-means cuts the two moons in half, and DBSCAN follows both shapes and leaves the noise out"></a> | **[DBSCAN and HDBSCAN](unsupervised_learning/03_dbscan_hdbscan.ipynb)**<br>Groups with any shape, found by looking for crowds. The points that fit nowhere are marked as noise. |
@@ -45,6 +51,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | <a href="unsupervised_learning/08_colour_compression.ipynb"><img src="images/08_colour_compression.png" width="320" alt="The same photo of a flower with all its colours and with 4, 16 and 64"></a> | **[Image colour compression](unsupervised_learning/08_colour_compression.ipynb)**<br>A photo painted again with only a few colours, chosen by K-means. Photo by vultilion, CC BY 2.0. |
 | <a href="semisupervised_learning/01_label_spreading.ipynb"><img src="images/01_label_spreading.png" width="320" alt="Two known labels travel around two circles, step by step, until every point has one"></a> | **[Label spreading](semisupervised_learning/01_label_spreading.ipynb)**<br>Two known labels are enough for 300 points, because each one passes to its neighbours. |
 | <a href="semisupervised_learning/02_learning_from_few_labels.ipynb"><img src="images/02_learning_from_few_labels.png" width="320" alt="A map of handwritten digits, first with 20 labels and then with a colour for every image"></a> | **[Learning from few labels](semisupervised_learning/02_learning_from_few_labels.ipynb)**<br>Recognise handwritten digits when somebody has labelled only 20 images. |
+| <a href="complete_project/01_customer_churn.ipynb"><img src="images/01_customer_churn.png" width="320" alt="The probability of leaving for each customer, and the money saved with each limit, highest at 0.2"></a> | **[A complete project: which customers will leave?](complete_project/01_customer_churn.ipynb)**<br>From a raw table to a saved model that makes predictions and saves money. |
 
 ## Quick start
 
@@ -63,7 +70,7 @@ jupyter lab
 
 Then open any notebook in the category folders and run it from top to bottom.
 
-Each notebook ends with three exercises and a link to the answers.
+Each notebook ends with three exercises and a link to the answers. Two examples read a table from the folder [`data/`](data/README.md), where you can see its source and its licence.
 
 ## Categories
 
@@ -82,6 +89,8 @@ This category includes algorithms where the model is trained on a labeled datase
 - [Naive Bayes](supervised_learning/10_naive_bayes.ipynb)
 - [Neural networks](supervised_learning/11_neural_networks.ipynb)
 - [Which classifier should I use?](supervised_learning/12_classifier_comparison.ipynb)
+- [Classifying text](supervised_learning/13_classifying_text.ipynb) (downloads the data the first time)
+- [Predicting over time](supervised_learning/14_predicting_over_time.ipynb)
 
 ### 2. Unsupervised Learning
 Unsupervised learning algorithms are used when the training data is not labeled, and the system tries to learn the patterns and the structure from the data without any explicit instructions. Start with the [introduction to unsupervised learning](unsupervised_learning/README.md). Directory: `unsupervised_learning/`
@@ -109,6 +118,12 @@ Training a model is only half of the work. This category covers how to measure w
 - [Hyperparameter search](model_evaluation/06_hyperparameter_search.ipynb)
 - [Probability calibration](model_evaluation/07_probability_calibration.ipynb)
 - [Explaining a model](model_evaluation/08_explaining_a_model.ipynb)
+- [Very uneven classes](model_evaluation/09_uneven_classes.ipynb)
+- [Choosing features](model_evaluation/10_choosing_features.ipynb)
+
+### 5. Complete Project
+One realistic problem from start to finish: decide what a good result is, clean a raw table, compare models, turn a probability into a decision, and save the model to use it in another program. Start with the [introduction to the project](complete_project/README.md). Directory: `complete_project/`
+- [A complete project: which customers will leave?](complete_project/01_customer_churn.ipynb)
 
 ## Contributing
 

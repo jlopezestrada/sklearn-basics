@@ -51,6 +51,10 @@ model = LabelSpreading(kernel="knn", n_neighbors=10).fit(X, labels)
 print(f"{(model.transduction_ == y).mean():.2f}")
 ```
 
+## Check what you know
+
+Answer the [quiz of this category](QUIZ.md).
+
 ## Read more
 
 - [Semi-supervised learning in the scikit-learn user guide](https://scikit-learn.org/stable/modules/semi_supervised.html)

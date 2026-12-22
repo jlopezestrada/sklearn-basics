@@ -38,6 +38,9 @@ Begin with the model in the middle column. Move to the last column only if the f
 | To know which columns matter | [Explaining a model](model_evaluation/08_explaining_a_model.ipynb) | It works with any model |
 | Curved borders with few rows | [Support vector machines](supervised_learning/06_support_vector_machines.ipynb) or [nearest neighbours](supervised_learning/05_nearest_neighbours.ipynb) | They adapt to the shape, but you must scale the columns |
 | Very fast answers, or word counts | [Naive Bayes](supervised_learning/10_naive_bayes.ipynb) | It only needs a few numbers for each class |
+| To classify messages or other short texts | [Word counts with logistic regression](supervised_learning/13_classifying_text.ipynb) | It is fast, and you can read the words that it learned |
+| To predict the next days or months | [Ridge with the last days as columns](supervised_learning/14_predicting_over_time.ipynb) | It can continue a line that grows, and trees cannot |
+| To find very rare cases, such as fraud | [Any classifier with class weights](model_evaluation/09_uneven_classes.ipynb) | It makes the rare cases more important |
 | To work with images, sound or long texts | [Neural networks](supervised_learning/11_neural_networks.ipynb), to learn the idea | For big problems, use a specialised library such as PyTorch |
 
 To see eight classifiers side by side, open [Which classifier should I use?](supervised_learning/12_classifier_comparison.ipynb)
@@ -46,8 +49,8 @@ To see eight classifiers side by side, open [Which classifier should I use?](sup
 
 1. **Compare with something very simple**, such as always predicting the average or the most common category.
 2. **Use [cross-validation](model_evaluation/01_cross_validation.ipynb)**, because one test can be lucky.
-3. **Choose the right measure.** With rare cases, accuracy says very little. See [Classification metrics](model_evaluation/02_classification_metrics.ipynb).
+3. **Choose the right measure.** With rare cases, accuracy says very little. See [Classification metrics](model_evaluation/02_classification_metrics.ipynb) and [Very uneven classes](model_evaluation/09_uneven_classes.ipynb).
 4. **Put the preparation and the model in a [pipeline](model_evaluation/05_pipelines_mixed_columns.ipynb)**, so that nothing from the test data reaches the training.
 5. **Tune at the end**, with a [hyperparameter search](model_evaluation/06_hyperparameter_search.ipynb). First check with [learning curves](model_evaluation/03_learning_validation_curves.ipynb) if you need more data or a different model.
 
-The data has the last word. If two models are almost equal, keep the simpler one.
+The data has the last word. If two models are almost equal, keep the simpler one. The [complete project](complete_project/01_customer_churn.ipynb) shows all these steps with one problem.

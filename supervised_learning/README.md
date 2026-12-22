@@ -84,7 +84,16 @@ Follow the notebooks in order, or jump to the one you need.
 
 There is also a [linear regression with real data](01_linear_regression_ch_example.ipynb), the prices of houses in California.
 
+Two examples use the same models with a special kind of data:
+
+- [Classifying text](13_classifying_text.ipynb): how to turn words into columns.
+- [Predicting over time](14_predicting_over_time.ipynb): how to use the past to predict the future, without cheating.
+
 Not sure where to start? [Which classifier should I use?](12_classifier_comparison.ipynb) compares eight of them and ends with a short guide.
+
+## Check what you know
+
+Answer the [quiz of this category](QUIZ.md).
 
 ## Read more
 

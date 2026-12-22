@@ -63,6 +63,10 @@ map_2d = PCA(n_components=2).fit_transform(X)
 print(groups[:5], map_2d.shape)
 ```
 
+## Check what you know
+
+Answer the [quiz of this category](QUIZ.md).
+
 ## Read more
 
 - [Unsupervised learning in the scikit-learn user guide](https://scikit-learn.org/stable/unsupervised_learning.html)
