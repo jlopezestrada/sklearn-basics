@@ -6,6 +6,8 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 
 <p align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Scikit_learn_logo_small.svg/2560px-Scikit_learn_logo_small.svg.png" width="300px"></p>
 
+**[Read it as a website](https://jlopezestrada.github.io/sklearn-basics/)**, with a page for each example and a search box.
+
 **Not sure where to start?** Answer two questions in [Which model should I use?](WHICH_MODEL.md)
 
 ## Gallery
@@ -122,7 +124,7 @@ The workflow in `.github/workflows/notebooks.yml` checks the format and runs eve
 
 ## Website
 
-The folder `website/` turns the notebooks, the READMEs and the gallery into a website with a search box. It shows the charts saved in the notebooks, so it does not run anything. To see it on your computer, with Python 3.13 or newer:
+The website is at <https://jlopezestrada.github.io/sklearn-basics/>. The folder `website/` turns the notebooks, the READMEs and the gallery into a website with a search box. It shows the charts saved in the notebooks, so it does not run anything. To see it on your computer, with Python 3.13 or newer:
 
 ```bash
 pip install -r website/requirements.txt
@@ -131,7 +133,7 @@ python website/build.py
 
 Then open `website/_build/html/index.html`. To add an example to the website, add it to the gallery of this README. The build stops if a notebook is missing there, or if a link between two pages is broken.
 
-To publish the website, open the **Actions** tab, choose **Website** and press **Run workflow**. Like the other workflow, it does not start by itself.
+To publish the changes, open the **Actions** tab, choose **Website** and press **Run workflow**. Like the other workflow, it does not start by itself.
 
 # License
 ![GitHub](https://img.shields.io/github/license/jlopezestrada/sklearn-basics)
