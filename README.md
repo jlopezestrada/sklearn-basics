@@ -16,6 +16,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | <a href="supervised_learning/03_ridge_lasso_elastic_net.ipynb"><img src="images/03_ridge_lasso_elastic_net.png" width="320" alt="Coefficients shrinking towards zero as the penalty grows, one chart for each model"></a> | **[Ridge, Lasso and Elastic Net](supervised_learning/03_ridge_lasso_elastic_net.ipynb)**<br>How a penalty shrinks the coefficients, why Lasso removes features, and when it rescues a model. |
 | <a href="supervised_learning/04_logistic_regression.ipynb"><img src="images/04_logistic_regression.png" width="320" alt="Three coloured regions, one per species, that turn pale near the borders between them"></a> | **[Logistic regression](supervised_learning/04_logistic_regression.ipynb)**<br>Which species of flower is it, and how sure is the model? Your first classifier. |
 | <a href="supervised_learning/05_nearest_neighbours.ipynb"><img src="images/05_nearest_neighbours.png" width="320" alt="Three maps of the same points: wild islands with one neighbour, a clean wave with 15, a blurred border with 100"></a> | **[K-nearest neighbours](supervised_learning/05_nearest_neighbours.ipynb)**<br>The closest points vote. See how the number of voters shapes the border, and why scaling matters. |
+| <a href="supervised_learning/06_support_vector_machines.ipynb"><img src="images/06_support_vector_machines.png" width="320" alt="The same ring of points separated with a straight line, a circle and a smooth curve"></a> | **[Support vector machines](supervised_learning/06_support_vector_machines.ipynb)**<br>The widest street between two classes, and the kernel trick that lets it bend. |
 
 ## Quick start
 
@@ -42,6 +43,7 @@ This category includes algorithms where the model is trained on a labeled datase
 - [Ridge, Lasso and Elastic Net](supervised_learning/03_ridge_lasso_elastic_net.ipynb)
 - [Logistic regression](supervised_learning/04_logistic_regression.ipynb)
 - [K-nearest neighbours](supervised_learning/05_nearest_neighbours.ipynb)
+- [Support vector machines](supervised_learning/06_support_vector_machines.ipynb)
 
 ### 2. Unsupervised Learning
 Unsupervised learning algorithms are used when the training data is not labeled, and the system tries to learn the patterns and the structure from the data without any explicit instructions. Directory: `unsupervised_learning/`
