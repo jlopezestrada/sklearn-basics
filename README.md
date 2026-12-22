@@ -48,7 +48,9 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 
 ## Quick start
 
-You need Python 3.12 or newer.
+**In the browser:** [run the notebooks in Google Colab](COLAB.md), without installing anything.
+
+**On your computer:** you need Python 3.12 or newer.
 
 ```bash
 git clone https://github.com/jlopezestrada/sklearn-basics.git

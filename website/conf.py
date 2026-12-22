@@ -33,7 +33,7 @@ html_favicon = "_static/logo.svg"
 html_baseurl = "https://jlopezestrada.github.io/sklearn-basics/"
 html_copy_source = False
 html_context = {"repository": "https://github.com/jlopezestrada/sklearn-basics"}
-html_sidebars = {"index": [], "WHICH_MODEL": []}
+html_sidebars = {"index": [], "WHICH_MODEL": [], "COLAB": []}
 html_theme_options = {
     "logo": {
         "text": "scikit-learn basics",
@@ -51,6 +51,7 @@ html_theme_options = {
     "secondary_sidebar_items": {
         "index": [],
         "WHICH_MODEL": ["page-toc"],
+        "COLAB": ["page-toc"],
         "*/*": ["page-toc", "notebook-links"],
         "*/solutions/*": ["page-toc", "notebook-links"],
     },

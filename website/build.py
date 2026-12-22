@@ -27,6 +27,7 @@ CATEGORIES = {
     "model_evaluation": "Model evaluation",
 }
 GUIDE = "WHICH_MODEL"
+COLAB = "COLAB"
 
 # The page with the list of solutions of each category.
 SOLUTIONS = """# Solutions
@@ -126,6 +127,11 @@ def main():
     SOURCE.mkdir(parents=True)
     shutil.copytree(REPO / "images", SOURCE / "images")
     copy_page(REPO / f"{GUIDE}.md", SOURCE / f"{GUIDE}.md")
+    # Every example links to this page, so it does not have a place in the menu.
+    colab = (REPO / f"{COLAB}.md").read_text(encoding="utf-8")
+    (SOURCE / f"{COLAB}.md").write_text(
+        f"---\norphan: true\n---\n\n{colab}", encoding="utf-8"
+    )
     notebooks = [path for folder in CATEGORIES for path in copy_category(folder)]
     write_home(notebooks)
     # -W makes the build fail if there is a problem, such as a broken link between pages.
