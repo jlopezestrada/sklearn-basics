@@ -1,0 +1,9 @@
+{# Links under the table of contents of each example. #}
+{%- if not pagename.endswith("/index") %}
+<div class="tocsection">
+  <a href="{{ repository }}/blob/main/{{ pagename }}.ipynb"><i class="fa-brands fa-github"></i>Open on GitHub</a>
+</div>
+<div class="tocsection">
+  <a href="{{ repository }}#quick-start"><i class="fa-solid fa-play"></i>Run it yourself</a>
+</div>
+{%- endif %}
