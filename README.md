@@ -24,6 +24,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | <a href="supervised_learning/11_neural_networks.ipynb"><img src="images/11_neural_networks.png" width="320" alt="The two moons separated with 1, 4 and 50 neurons: a straight border, a zigzag and a detailed shape"></a> | **[Neural networks](supervised_learning/11_neural_networks.ipynb)**<br>Every neuron adds a fold to the border. See how a network learns, and what its neurons look at. |
 | <a href="supervised_learning/12_classifier_comparison.ipynb"><img src="images/12_classifier_comparison.png" width="320" alt="Eight classifiers on three problems, each one drawing a different border between the same points"></a> | **[Which classifier should I use?](supervised_learning/12_classifier_comparison.ipynb)**<br>Eight models side by side on the same data, and a short guide to choose one. |
 | <a href="model_evaluation/01_cross_validation.ipynb"><img src="images/01_cross_validation.png" width="320" alt="Five rounds of cross-validation, each one with a different fold as the test, and the score of each round"></a> | **[Cross-validation](model_evaluation/01_cross_validation.ipynb)**<br>One test depends on luck. See how five tests give a score that you can trust. |
+| <a href="model_evaluation/02_classification_metrics.ipynb"><img src="images/02_classification_metrics.png" width="320" alt="Three confusion matrices of the same model: a low threshold finds more tumours, a high one gives fewer false alarms"></a> | **[Classification metrics](model_evaluation/02_classification_metrics.ipynb)**<br>Accuracy is not enough. Two kinds of mistakes, and one threshold that exchanges them. |
 
 ## Quick start
 
@@ -67,6 +68,7 @@ Semi-supervised learning falls between supervised learning and unsupervised lear
 ### 4. Model Evaluation and Pipelines
 Training a model is only half of the work. This category covers how to measure whether a model is good, how to compare and tune models fairly, and how to chain the preparation of the data and the model into a single pipeline. Directory: `model_evaluation/`
 - [Cross-validation](model_evaluation/01_cross_validation.ipynb)
+- [Classification metrics](model_evaluation/02_classification_metrics.ipynb)
 
 ## How each notebook is organised
 
