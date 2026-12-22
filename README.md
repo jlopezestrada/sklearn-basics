@@ -27,6 +27,7 @@ A repository containing examples of Scikit-learn usage in Python for machine lea
 | <a href="model_evaluation/02_classification_metrics.ipynb"><img src="images/02_classification_metrics.png" width="320" alt="Three confusion matrices of the same model: a low threshold finds more tumours, a high one gives fewer false alarms"></a> | **[Classification metrics](model_evaluation/02_classification_metrics.ipynb)**<br>Accuracy is not enough. Two kinds of mistakes, and one threshold that exchanges them. |
 | <a href="model_evaluation/03_learning_validation_curves.ipynb"><img src="images/03_learning_validation_curves.png" width="320" alt="Three learning curves: two lines that meet low, two lines far apart, and two lines that meet high"></a> | **[Learning and validation curves](model_evaluation/03_learning_validation_curves.ipynb)**<br>More data or another model? Two charts that tell you what to do next. |
 | <a href="model_evaluation/04_feature_scaling.ipynb"><img src="images/04_feature_scaling.png" width="320" alt="The same wines before scaling, squeezed into a vertical line, and after scaling, in three groups"></a> | **[Feature scaling](model_evaluation/04_feature_scaling.ipynb)**<br>What your model really sees when one column has big numbers and another has small ones. |
+| <a href="model_evaluation/05_pipelines_mixed_columns.ipynb"><img src="images/05_pipelines_mixed_columns.png" width="320" alt="A pipeline drawn as boxes: numbers and categories follow different paths and meet in the model"></a> | **[Pipelines with mixed columns](model_evaluation/05_pipelines_mixed_columns.ipynb)**<br>Numbers, words and missing values in one object, and a trap that finds patterns in pure noise. |
 
 ## Quick start
 
@@ -73,6 +74,7 @@ Training a model is only half of the work. This category covers how to measure w
 - [Classification metrics](model_evaluation/02_classification_metrics.ipynb)
 - [Learning and validation curves](model_evaluation/03_learning_validation_curves.ipynb)
 - [Feature scaling](model_evaluation/04_feature_scaling.ipynb)
+- [Pipelines with mixed columns](model_evaluation/05_pipelines_mixed_columns.ipynb)
 
 ## How each notebook is organised
 
